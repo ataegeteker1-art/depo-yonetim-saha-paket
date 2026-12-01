@@ -1,0 +1,4125 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Saha Paketi — Sarıpekmez İnşaat — 2 Aralık 2026</title><style>
+@page { size: A4; margin: 12mm; }
+body { font-family: Calibri, Arial, sans-serif; font-size: 10.5pt; line-height: 1.35; color: #111; max-width: 190mm; margin: auto; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; padding-bottom: 3px; }
+h2 { font-size: 13pt; margin-top: 14px; }
+h3 { font-size: 11.5pt; }
+table { border-collapse: collapse; width: 100%; margin: 6px 0; page-break-inside: auto; }
+tr { page-break-inside: avoid; }
+th, td { border: 1px solid #555; padding: 3px 5px; vertical-align: top; font-size: 9.5pt; }
+th { background: #e8e8e8; }
+td:empty::after { content: "\00a0"; }
+td { height: 18px; }
+blockquote { border-left: 3px solid #999; margin: 6px 0; padding: 2px 8px; color: #333; }
+.doc { page-break-before: always; }
+.doc:first-of-type { page-break-before: auto; }
+.cover { text-align: center; margin-top: 60mm; }
+@media screen { body { padding: 20px; } .doc { border-top: 4px solid #ccc; margin-top: 30px; padding-top: 10px; } }
+</style></head><body><div class="cover"><h1>SAHA PAKETİ</h1><p><b>Sarıpekmez İnşaat — Dijital Depo ve Malzeme Yönetimi</b></p><p>Saha ziyareti: 2 Aralık 2026 Çarşamba</p><p>Hazırlanma: 30 Kasım 2026 · Gizli — ticari sır</p><p style="margin-top:20mm;text-align:left">İçindekiler:<br>A1 Yönetici özeti<br>A2 Ziyaret ve görüşme planı<br>A3 Soru seti (saha kartı)<br>A4 Belge listesi<br>A5 Şablonlar<br>A6 Ziyaret sonu kontrol<br>A7 Fiyat sorulursa</p></div>
+<section class="doc"><h1>Yönetici Özeti — Sarıpekmez İnşaat Saha Ziyareti</h1>
+<p><strong>Tarih:</strong> 2 Aralık 2026 Çarşamba · <strong>Yer:</strong> Firma merkezi/deposu (+ mümkünse bir aktif şantiye)</p>
+<h2>Ziyaretin amacı</h2>
+<p>Depo ve malzeme hareketlerinin bugün <strong>gerçekte</strong> nasıl yürüdüğünü yerinde görmek, ilgili kişilerle konuşmak, belge örnekleri toplamak; böylece firmaya özel bir depo/malzeme yazılımının <strong>kapsamını ve fiyatını</strong> savunulabilir biçimde belirlemek. Firma hakkında bugün bildiğimiz tek şey ön görüşmedeki beyanlardır; hiçbirini doğrulanmış kabul etmiyoruz. Her kritik beyanı bir belge, kayıt ya da gözlemle eşleştirin: "Bunun bir örneğini görebilir miyim?"</p>
+<h2>Ayrılmadan önce mutlaka öğrenilmesi gereken 10 bilgi</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Bilgi</th>
+<th>Neden kritik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Firma malzeme satıyor / müşteriye sevk ediyor mu?</strong> Payı ne, malzeme önce depoya giriyor mu?</td>
+<td>Evetse sistem yalnız iç tüketim değil satış/sevkiyat ve irsaliye kesmeyi de kapsar; fiyatı en çok değiştiren soru</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Muhasebe</strong> içeride mi, mali müşavirde mi; hangi program ve sürüm?</td>
+<td>Entegrasyonun ne kadar mümkün ve pahalı olacağı buna bağlı</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>e-İrsaliye / İDİS durumu:</strong> firma e-irsaliye mükellefi mi, irsaliye kesiyor mu?</td>
+<td>Şantiyeler arası taşımada bile sevk irsaliyesi gerekebilir; yazılımın irsaliye üretmesi gerekir. Muhasebe dışarıdaysa ziyaret sırasında mali müşaviri arayın (Telefon Kartı)</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Karar verici, bütçe ve zaman beklentisi, başarı kriteri</strong> ("6 ay sonra ne değişmiş olursa başarılı sayarsınız?")</td>
+<td>Teklifin kime, hangi bantta ve hangi hedefle verileceği</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Lokasyonlar:</strong> kaç depo, kaç şantiye, açık alan/araç/taşeron elinde stok var mı?</td>
+<td>Veri yapısının temeli; fiyat ve kurulum planı</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Kullanıcılar:</strong> kaç kişi, hangi rollerle kullanacak; teslim alan usta/bekçi kullanıcı mı?</td>
+<td>Yetki yapısı, eğitim, mobil ihtiyaç</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Ölçek:</strong> malzeme kalemi sayısı, günlük hareket, aylık irsaliye adedi</td>
+<td>Mimari ve efor tahmini</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Kritik akış kuralları:</strong> transfer tek mi iki adımlı mı, alış birimi ≠ kullanım birimi mi, irsaliye birden fazla şantiyeye bölünüyor mu, depoya hiç girmeyen malzeme (hazır beton, doğrudan şantiye teslimi) var mı?</td>
+<td>Her biri veritabanı tasarımını değiştirir</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Bugünkü kayıt aracı ve geçmiş veri:</strong> defter, Excel, WhatsApp, program? Geçmiş aktarılacak mı, açılış sayımı mı?</td>
+<td>Geçiş planı ve veri aktarım eforu</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>ROI baz verisi:</strong> kayda harcanan süre, sayım farkı, bilinen kayıp/fire, yıllık malzeme alımı, ortalama stok değeri, bu işle uğraşan kişi sayısı</td>
+<td>Yatırımın kendini ne sürede ödediğini gösterebilmek</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Malzeme izi testi:</strong> En az 3 gerçek hareketi belgeden belgeye takip edin: (a) tedarikçiden giriş, (b) şantiyeye transfer veya çıkış, (c) iade, fire ya da sayım farkı. En az (a) ve (b) olmadan ayrılmayın.</p>
+<h2>Pakette ne var?</h2>
+<table>
+<thead>
+<tr>
+<th>Belge</th>
+<th>Ne işe yarar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A2 Ziyaret ve görüşme planı</td>
+<td>Rol eşleme, 2 saat / yarım gün / tam gün çizelgeleri, açılış-kapanış metinleri, "Mutlaka çıkmadan önce" kartı</td>
+</tr>
+<tr>
+<td>A3 Saha kartı (soru seti)</td>
+<td>Rol bazlı sorular; ★2S = kısa ziyarette de sorulur; Mali Müşavir Telefon Kartı</td>
+</tr>
+<tr>
+<td>A4 Belge listesi</td>
+<td>Hangi belgeden kaç örnek, kimden, hangi formatta</td>
+</tr>
+<tr>
+<td>A5 Şablonlar</td>
+<td>El ile doldurulacak 8 form</td>
+</tr>
+<tr>
+<td>A6 Ziyaret sonu kontrol</td>
+<td>Ayrılmadan önce 10 dakikada doldurulur; teklif kuralı burada</td>
+</tr>
+<tr>
+<td>A7 Fiyat sorulursa</td>
+<td>Kesin rakam vermeden söylenecekler</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Hatırlatma:</strong> Kişisel veri (isim, TC, telefon) toplamayın; belge fotoğraflarında kişisel alanları kapatın veya sonradan maskeleyin. Belgeler ticari sırdır.</p></section>
+<section class="doc"><h1>Çıktı 1 — Saha Ziyareti ve Görüşme Planı</h1>
+<p><strong>Ziyaret:</strong> 2 Aralık 2026 Çarşamba · <strong>Yer:</strong> Firma merkezi/deposu (+ mümkünse bir aktif şantiye) · <strong>Hazırlanma:</strong> 30 Kasım 2026</p>
+<blockquote>
+<p>Firma hakkında hiçbir bilgi doğrulanmış değildir. Bu plan; organizasyon, depo/şantiye sayısı ve kişiler bilinmeden, sahada ilk 10 dakikada uyarlanacak şekilde hazırlanmıştır. Soru ID'leri Saha Kartı ve tam soru setiyle aynıdır.</p>
+</blockquote>
+<hr>
+<h2>1. Ziyaret Hedefleri (5)</h2>
+<ol>
+<li><strong>Kapsam sınırını çizmek:</strong> Firma yalnız kendi şantiyeleri için mi malzeme yönetiyor, yoksa satış/sevkiyat da yapıyor mu (SAH-P0-01); e-irsaliye/İDİS mükellefiyeti ve muhasebe yapısı (SAH-P0-02, MUH-P0-01/02).</li>
+<li><strong>Temel akışları belgeyle görmek:</strong> Giriş, çıkış/transfer ve iade/fire/sayım farkı için <strong>3 gerçek hareketi</strong> belgeden belgeye izlemek (malzeme izi testi).</li>
+<li><strong>Ölçeği sayıya dökmek:</strong> Lokasyon sayısı ve tipi, malzeme kalemi, günlük/aylık hareket ve irsaliye hacmi, kullanıcı sayısı ve rolleri.</li>
+<li><strong>Veri modelini değiştiren 17 kritik karar noktasını cevaplamak</strong> (birim, transfer, eksi stok, düzeltme, proje maliyeti, taşeron, depoya girmeyen malzeme vb.).</li>
+<li><strong>Ticari çerçeveyi netleştirmek:</strong> Karar verici, bütçe ve zaman beklentisi, "6 ay sonra başarı" kriteri ve geri dönüş hesabı için baz veriler (kayıt süresi, sayım farkı, kayıp/fire, arama/rapor süresi).</li>
+</ol>
+<hr>
+<h2>2. Ziyaret Öncesi Hazırlık Listesi</h2>
+<p><strong>1 Aralık (ziyaret öncesi gün)</strong></p>
+<table>
+<thead>
+<tr>
+<th>☐</th>
+<th>İş</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐</td>
+<td>Randevuyu ve <strong>toplam süreyi</strong> teyit et (2 saat / yarım gün / tam gün planından hangisi uygulanacak).</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Sahibe, ziyarette kimlerin bulunabileceğini sor: depo sorumlusu, muhasebe/mali müşavir, satın alma, şantiye şefi. Muhasebe dışarıdaysa ziyaret günü mali müşaviri 10 dk telefonla arayabilir miyiz? Mümkünse bir aktif şantiyeye gidilebilir mi?</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Hazır tutmalarını rica et: son gelen irsaliyeler, stok defteri/Excel'i, son sayım listesi (varsa). "Hazırlık yapmayın, olduğu gibi görmek istiyoruz" vurgusu.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Saha Kartı'nı, şablonları ve Ziyaret Sonu Kontrol Listesi'ni oku; 2 saatlik versiyondaki 26 soruyu (★2S) ve satış/muhasebe değişim kurallarını gözden geçir.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Fiyat sorulursa yanıt sayfasını oku (kesin rakam verilmeyecek).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Yanınıza alınacaklar</strong></p>
+<table>
+<thead>
+<tr>
+<th>☐</th>
+<th>Malzeme</th>
+<th>Adet / not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐</td>
+<td>Saha Kartı (rol bazlı soru kartları + Mali Müşavir Telefon Kartı)</td>
+<td>1 takım (2 kişilik ekipte 2)</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Tam soru seti (analiz versiyonu, takip dalları ve gerekçeler)</td>
+<td>1 kopya, çantada başvuru için</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Görüşme Not Formu</td>
+<td>8–10 sayfa</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Süreç Akış Formu</td>
+<td>4 sayfa</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Malzeme İzi Formu</td>
+<td><strong>4 sayfa</strong> (3 iz + 1 yedek / satış izi)</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Depo/Lokasyon Gözlem Formu</td>
+<td>Lokasyon sayısı + 1 (en az 3)</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Belge Envanter Formu</td>
+<td>2 sayfa</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Ölçek ve ROI Baz Veri Formu</td>
+<td>1–2 sayfa</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Problem/İstisna Formu</td>
+<td>2 sayfa</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Ziyaret Sonu Kontrol Listesi + Günlük Sonu Özet Formu</td>
+<td>2 + 1</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Belge talep listesi (müşteriye bırakılacak kısa versiyon, Çıktı 3 §3)</td>
+<td>2 kopya</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Gizlilik notu (aşağıdaki §2.1 metni, tek sayfa, imza alanlı)</td>
+<td>2 kopya</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Telefon (şarjlı) + powerbank — fotoğraf, saat ölçümü, sinyal/hız testi uygulaması</td>
+<td>—</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Altlıklı pano (clipboard), 2 renk kalem (siyah = beyan, kırmızı = görüldü/kanıt), yapışkan not</td>
+<td>—</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Şerit metre (raf/alan ölçüsü gerekirse)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Boş USB bellek — yalnız firma tercih ederse dosya kopyası için</td>
+<td>1</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Kartvizit / iletişim bilgisi</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>2.1 Gizlilik notu (müşteriye verilecek kısa metin)</h3>
+<blockquote>
+<p>"Bu ziyarette görülen belge, kayıt ve bilgiler yalnızca firmanıza önerilecek yazılımın kapsamını ve teklifini hazırlamak için kullanılacaktır. Üçüncü kişilerle paylaşılmaz. Notlarda çalışan isimleri yer almaz; belge fotoğraflarında isim, TC kimlik no, telefon, imza ve plaka gibi bilgiler kapatılır veya maskelenir. Fotoğraf yalnızca izin verilen belge ve alanlardan çekilir. Talep etmeniz hâlinde çalışma sonunda size ait belge kopyaları silinir."
+Tarih: ____ · Ziyaret eden: ____ · Firma yetkilisi: ____</p>
+</blockquote>
+<hr>
+<h2>3. Rol Eşleme Adımı (ilk 10 dakika)</h2>
+<p><strong>Amaç:</strong> Gerçek organizasyonu öğrenip soru tablolarını kişilere dağıtmak. Bir kişi birden fazla rol üstlenebilir.</p>
+<p><strong>Sahibe sorulacak tek soru:</strong> "Malzemenin size geldiği andan şantiyede kullanılana kadar hangi işlere kim bakıyor? Bugün bunlardan kimlerle görüşebiliriz?"</p>
+<table>
+<thead>
+<tr>
+<th>Rol kodu</th>
+<th>Hipotez rol</th>
+<th>Bugün kim? (kişi kodu, isim yazılmaz)</th>
+<th>Burada mı / saat</th>
+<th>Aynı kişide başka rol</th>
+<th>Not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SAH</td>
+<td>Firma sahibi / genel müdür</td>
+<td>K1</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>DEP</td>
+<td>Depo sorumlusu / ambar</td>
+<td>K__</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>SAT</td>
+<td>Satın alma</td>
+<td>K__</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>MUH</td>
+<td>Muhasebe (iç) / mali müşavir (dış)</td>
+<td>K__</td>
+<td></td>
+<td></td>
+<td>İç ☐ Dış ☐</td>
+</tr>
+<tr>
+<td>SAN</td>
+<td>Şantiye şefi / teknik ofis</td>
+<td>K__</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>TES</td>
+<td>Saha teslim (formen, bekçi, teslim alan)</td>
+<td>K__</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>SEV</td>
+<td>Sevkiyat / şoför</td>
+<td>K__</td>
+<td></td>
+<td></td>
+<td>Satış var mı ☐</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Eşleme kuralları</strong></p>
+<table>
+<thead>
+<tr>
+<th>Durum</th>
+<th>Ne yapılır</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bir kişi birden fazla rolde (ör. sahip = satın alma)</td>
+<td>O rollerin tablolarını birleştir; <strong>[ÇK]</strong> işaretli soruları o kişiye sorma, varsa başka birine sor.</td>
+</tr>
+<tr>
+<td>Rol kimsede yok (ör. ayrı satın alma yok)</td>
+<td>Rolün P0 sorularını o işi fiilen yapana sor; kimse yapmıyorsa "yok" diye not et — bu da bulgudur.</td>
+</tr>
+<tr>
+<td>Rol var ama bugün burada değil</td>
+<td>P0'larını o işi en iyi bilen kişiye sor (cevap <strong>B</strong>), telefon randevusu al (Ziyaret Sonu Kontrol aksiyon tablosu).</td>
+</tr>
+<tr>
+<td>Muhasebe dışarıda (mali müşavir)</td>
+<td>MUH-P0-01/02'nin "kim, hangi program" kısmı sahibe. <strong>Sahibin izniyle ziyaret sırasında mali müşaviri 10 dk hoparlörle arayın (tercihen sahip oturumunun sonunda)</strong> ve Mali Müşavir Telefon Kartı'nı kullanın. Ulaşılamazsa 48 saat içinde randevu alın ve Ziyaret Sonu Kontrol aksiyon tablosuna yazın.</td>
+</tr>
+<tr>
+<td>Muhasebe kişisi bugün sahada</td>
+<td>SAH-P0-02 atlanır (aynı bilgi muhasebe oturumunda sorulur).</td>
+</tr>
+<tr>
+<td>Satış/sevkiyat yok (SAH-P0-01)</td>
+<td>SEV tablosundan yalnız SEV-P0-03 (kendi aracıyla taşıma) sorulur.</td>
+</tr>
+<tr>
+<td>Satış/sevkiyat var</td>
+<td>SEV-P0-01/02/04 sorulur ve 2 saatlik versiyona girer (yerine SAT-P0-02/03 telefona kalır); malzeme izine (d) satış izi eklenir.</td>
+</tr>
+<tr>
+<td>Şantiye ziyareti mümkün değil</td>
+<td>SAN/TES soruları ofiste; sinyal gözlemi yerine "şantiyede internet" beyanı <strong>B</strong> olarak alınır ve telefonda teyit edilir.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>4. Zaman Çizelgeleri</h2>
+<blockquote>
+<p>Sıra ilkesi: <strong>Sahip (büyük resim, kapsam, karar) → Depo (gerçek akış, yerinde) → Muhasebe/Satın alma → Şantiye/Teslim → Sahip ile özet ve doğrulama.</strong> Kapsamı belirleyen sorular (SAH-P0-01, 03, 04; muhasebe dışarıdaysa SAH-P0-02) her versiyonda ilk 15 dakikadadır. Süre hesabı: P0 soru ≈ 3 dk, P1 ≈ 2 dk.</p>
+</blockquote>
+<h3>4.1 Kısa ziyaret — 2 saat</h3>
+<blockquote>
+<p><strong>Not:</strong> 2 saatlik ziyaret, tek kişilik ekipte yalnız kapsam ve ölçek bilgisini toplar. İkinci kısa ziyaret veya ekran görüşmesi kapanışta mutlaka tarihlenir.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Saat</th>
+<th>Oturum</th>
+<th>Kiminle</th>
+<th>Hedef</th>
+<th>Sorular / iş</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:10</td>
+<td>Açılış + rol eşleme</td>
+<td>Sahip</td>
+<td>Güven, izinler, kişi haritası</td>
+<td>Açılış metni · Rol eşleme tablosu</td>
+</tr>
+<tr>
+<td>0:10–0:37</td>
+<td>Sahip — kapsam ve çerçeve</td>
+<td>Sahip</td>
+<td>Kapsam sınırı, karar/bütçe, ölçek, değer, ROI</td>
+<td>SAH-P0-01, 03, 04, 05, 06, 07, 08, 09, 10 (9 × 3 dk). Muhasebe dışarıdaysa SAH-P0-01'e tek cümle: "Muhasebe kimde, e-irsaliye kullanıyor musunuz?"</td>
+</tr>
+<tr>
+<td>0:37–1:16</td>
+<td>Depo — yerinde</td>
+<td>Depo</td>
+<td>Gerçek akış, lokasyon, birim, transfer, eksi stok, hacim, sayım</td>
+<td>DEP-P0-01…08 (8 × 3 dk) + gözlem turu ve iz (a)+(b) 15 dk (DEP-P0-01/02/05 ile birleşik)</td>
+</tr>
+<tr>
+<td>1:16–1:31</td>
+<td>Muhasebe + Satın alma</td>
+<td>MUH, SAT</td>
+<td>Program, e-irsaliye, düzeltme; bölünen irsaliye, belge hacmi</td>
+<td>MUH-P0-01, 02, 03 · SAT-P0-02, 03. Muhasebe dışarıdaysa MUH yerine <strong>mali müşavir araması 10 dk</strong> (Telefon Kartı)</td>
+</tr>
+<tr>
+<td>1:31–1:43</td>
+<td>Şantiye</td>
+<td>SAN (veya onu bilen kişi)</td>
+<td>Depoya girmeyen malzeme, proje maliyeti, taşeron, internet</td>
+<td>SAN-P0-01…04 (4 × 3 dk)</td>
+</tr>
+<tr>
+<td>1:43–1:50</td>
+<td>Ziyaret sonu kontrol</td>
+<td>Not tutucu (tek kişide: görüşmeci)</td>
+<td>Eksikleri görmek</td>
+<td>Ziyaret Sonu Kontrol Listesi</td>
+</tr>
+<tr>
+<td>1:50–2:00</td>
+<td>Özet + kapanış</td>
+<td>Sahip</td>
+<td>Doğrulama, belge talebi, takip tarihi</td>
+<td>3 bulguyu teyit · Kapanış metni · Belge talep listesi · <strong>ikinci görüşme tarihi</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Satış kuralı:</strong> SAH-P0-01'de satış anlamlı ise 1:16–1:31 oturumunda SAT-P0-02/03 yerine SEV-P0-01, 02, 04 sorulur.
+<strong>Taşma kuralı:</strong> Satış varsa veya muhasebe dışarıdaysa (müşavir araması) MUH-P0-03 telefona bırakılır; aynı bilgi Mali Müşavir Kartı ⑤ ile toplanır.</p>
+<p><strong>2 saatte yapılmayanlar:</strong> sayısal sağlama, iz (c), SAT-P0-01, SAT-P0-04, MUH-P0-04, MUH-P0-05, SAN-P0-05, SAN-P0-06, TES-P0-01…04, DEP-P0-09, SEV-P0-03 ve tüm P1/P2'ler → telefon veya ikinci görüşme.</p>
+<h3>4.2 Yarım gün — 4 saat</h3>
+<table>
+<thead>
+<tr>
+<th>Saat</th>
+<th>Oturum</th>
+<th>Kiminle</th>
+<th>Hedef</th>
+<th>Sorular / iş</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00–0:15</td>
+<td>Açılış + rol eşleme</td>
+<td>Sahip</td>
+<td>—</td>
+<td>Açılış · Rol eşleme</td>
+</tr>
+<tr>
+<td>0:15–0:50</td>
+<td>Sahip</td>
+<td>Sahip</td>
+<td>Kapsam, çerçeve, kapsam opsiyonları</td>
+<td>SAH-P0 (10) · SAH-P1-01, 05 · (muhasebe dışarıdaysa sonunda mali müşavir araması: +10 dk, şantiye oturumundan alınır)</td>
+</tr>
+<tr>
+<td>0:50–2:20</td>
+<td>Depo + gözlem</td>
+<td>Depo</td>
+<td>Akış, lokasyon, birim, transfer, sayım, kontrol</td>
+<td>DEP-P0 (9) · DEP-P1-01, 03, 05 · Gözlem turu 20 dk · İz (a)+(b) 25 dk · Sayısal sağlama 3 kalem 12 dk</td>
+</tr>
+<tr>
+<td>2:20–2:25</td>
+<td>Ekip içi 5 dk</td>
+<td>Ekip</td>
+<td>P0 kartında ara kontrol</td>
+<td>"Mutlaka çıkmadan önce" kartı</td>
+</tr>
+<tr>
+<td>2:25–2:50</td>
+<td>Muhasebe</td>
+<td>MUH</td>
+<td>Entegrasyon, e-irsaliye, düzeltme, değer, kodlar</td>
+<td>MUH-P0 (5) · MUH-P1 (2) · İz (a) fatura ucu</td>
+</tr>
+<tr>
+<td>2:50–3:05</td>
+<td>Satın alma</td>
+<td>SAT</td>
+<td>Talep/sipariş, bölünen irsaliye, mükerrer alım</td>
+<td>SAT-P0 (4)</td>
+</tr>
+<tr>
+<td>3:05–3:40</td>
+<td>Şantiye + Saha teslim</td>
+<td>SAN, TES</td>
+<td>Depoya girmeyen malzeme, proje, taşeron, internet, mal kabul</td>
+<td>SAN-P0 (6) · TES-P0 (4) · İz (c)</td>
+</tr>
+<tr>
+<td>3:40–3:50</td>
+<td>Sevkiyat / boşluk tamamlama</td>
+<td>SEV veya eksik rol</td>
+<td>Koşullu sorular, ÇK'ler</td>
+<td>SEV-P0 (satış varsa 01, 02, 04; yoksa 03)</td>
+</tr>
+<tr>
+<td>3:40–3:50 (paralel)</td>
+<td>Ziyaret sonu kontrol</td>
+<td>Not tutucu</td>
+<td>Eksikler</td>
+<td>Ziyaret Sonu Kontrol Listesi</td>
+</tr>
+<tr>
+<td>3:50–4:00</td>
+<td>Özet + kapanış</td>
+<td>Sahip</td>
+<td>Doğrulama, açık konular, sonraki adım</td>
+<td>Kapanış metni</td>
+</tr>
+</tbody>
+</table>
+<p>Yarım günde telefona kalanlar: SAH-P1-02, 03, 04 · DEP-P1-02, 04, 06 · SAT-P1 · SAN-P1 · tüm P2'ler.</p>
+<h3>4.3 Tam gün — 09:00–17:00</h3>
+<table>
+<thead>
+<tr>
+<th>Saat</th>
+<th>Oturum</th>
+<th>Kiminle</th>
+<th>Hedef</th>
+<th>Sorular / iş</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>09:00–09:20</td>
+<td>Açılış + rol eşleme + gün planı</td>
+<td>Sahip</td>
+<td>—</td>
+<td>Açılış · Rol eşleme · Şantiye ziyaret saati teyidi</td>
+</tr>
+<tr>
+<td>09:20–10:20</td>
+<td>Sahip</td>
+<td>Sahip</td>
+<td>Tüm sahip soruları (+ gerekiyorsa mali müşavir araması)</td>
+<td>SAH (16)</td>
+</tr>
+<tr>
+<td>10:20–12:30</td>
+<td>Depo + gözlem + mal kabul</td>
+<td>Depo (+ TES, teslimat olursa)</td>
+<td>Gerçek akış; varsa canlı mal kabul gözlemi</td>
+<td>DEP (18) ≈ 44 dk · Gözlem turu 30 dk · İz (a)+(b) 30 dk · Sayısal sağlama 5 kalem 25 dk</td>
+</tr>
+<tr>
+<td>12:30–13:15</td>
+<td>Öğle</td>
+<td>—</td>
+<td>Gayriresmî sohbet (soru listesi çıkarılmaz)</td>
+<td>Not: yalnız sonra hatırlananlar</td>
+</tr>
+<tr>
+<td>13:15–14:00</td>
+<td>Muhasebe</td>
+<td>MUH</td>
+<td>—</td>
+<td>MUH (8) · İz (a) fatura ucu · İz (c) düzeltilmiş kayıt</td>
+</tr>
+<tr>
+<td>14:00–14:30</td>
+<td>Satın alma</td>
+<td>SAT</td>
+<td>—</td>
+<td>SAT (7)</td>
+</tr>
+<tr>
+<td>14:30–16:00</td>
+<td>Şantiye ziyareti</td>
+<td>SAN, TES</td>
+<td>Şantiye gerçekliği, sinyal, konteyner</td>
+<td>SAN (12) · TES (6) · Lokasyon gözlem formu · İz (b) alan ucu</td>
+</tr>
+<tr>
+<td>16:00–16:20</td>
+<td>Sevkiyat / şoför + ÇK'ler</td>
+<td>SEV</td>
+<td>—</td>
+<td>SEV (6) · ÇK soruları</td>
+</tr>
+<tr>
+<td>16:20–16:35</td>
+<td>Ziyaret sonu kontrol</td>
+<td>Ekip</td>
+<td>Eksik listesi, aksiyonlar</td>
+<td>Ziyaret Sonu Kontrol Listesi · Günlük Sonu Özet Formu taslağı</td>
+</tr>
+<tr>
+<td>16:35–17:00</td>
+<td>Özet + kapanış</td>
+<td>Sahip</td>
+<td>Doğrulama, açık konular, takvim</td>
+<td>Kapanış metni · Belge talep listesi</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>5. Oturum Hedefleri (kısa kart)</h2>
+<table>
+<thead>
+<tr>
+<th>Oturum</th>
+<th>Çıkarken elimizde olmalı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sahip</td>
+<td>Satış var/yok + yüzde · muhasebe kimde, e-belge durumu · başarı kriteri (cümle) · karar verici · bütçe/zaman beklentisi (ya da "verilmedi") · şantiye/depo sayısı · kullanıcı sayısı · değer takibi kararı · onay kuralları · geçmiş veri/açılış sayımı tutumu · kayıp/fark tahmini · yıllık malzeme alımı, ortalama stok tutarı, personel maliyeti (kabaca)</td>
+</tr>
+<tr>
+<td>Depo</td>
+<td>İz (a) ve (b) belgeleri · lokasyon listesi + gözlem formu · kayıt aracı + kalem sayısı + arama süresi · 3 malzemenin birimleri · transfer şekli · eksi stok/kayıtsız çıkış · günlük hareket + kayıt süresi · son sayım ve fark · iade/fire/kayıp ayrımı</td>
+</tr>
+<tr>
+<td>Muhasebe</td>
+<td>Program/sürüm/kurulum + iç/dış · e-irsaliye mükellefiyeti + kesilen irsaliye örneği · entegratör adı · düzeltme ve dönem kuralı · irsaliye–fatura eşleştirme şekli ve süresi</td>
+</tr>
+<tr>
+<td>Satın alma</td>
+<td>Talep/sipariş kanalı · bölünen irsaliye var/yok · tedarikçi ve aylık irsaliye sayısı, doğrudan şantiye oranı · mükerrer alım örneği</td>
+</tr>
+<tr>
+<td>Şantiye / Teslim</td>
+<td>Depoya girmeyen malzemenin kaydı · proje/maliyet merkezi ihtiyacı · taşeron malzemesi · internet/cihaz durumu (gözlemle) · sarf anı · mal kabul adımları, fark/kantar · belgesiz teslim</td>
+</tr>
+<tr>
+<td>Sevkiyat</td>
+<td>(Koşullu) satış akışı, ölçeği, satışta tartım ve irsaliye kaynağı · araçla taşımada belge</td>
+</tr>
+<tr>
+<td>Sahip — kapanış</td>
+<td>Duyulanların 3 maddelik teyidi · çelişkilerin netleştirilmesi · belge teslim tarihi · takip görüşmesi tarihi</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>6. Ekip İçi Rol Dağılımı</h2>
+<h3>6.1 Tek kişilik ekip</h3>
+<table>
+<thead>
+<tr>
+<th>İş</th>
+<th>Nasıl</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Görüşme + not</td>
+<td>Görüşme Not Formu'na yalnız <strong>soru ID + anahtar kelime + sayı</strong> yaz; cümleleri ara verilerde tamamla. Ses kaydı yalnız açık izinle.</td>
+</tr>
+<tr>
+<td>Fotoğraf/belge</td>
+<td>Görüşme sırasında değil, <strong>oturum sonunda toplu</strong> çek; her fotoğrafı anında Belge Envanter Formu'na numarala.</td>
+</tr>
+<tr>
+<td>Zaman</td>
+<td>Telefonda oturum bitiş alarmı kur. P0 bitmeden P1'e geçme.</td>
+</tr>
+<tr>
+<td>Malzeme izi / sayım</td>
+<td>Depo oturumunun içine göm (DEP-P0-01 ve DEP-P0-08 sırasında).</td>
+</tr>
+<tr>
+<td>Kontrol</td>
+<td>Her oturum sonunda 1 dakika "Mutlaka çıkmadan önce" kartında işaretleme.</td>
+</tr>
+</tbody>
+</table>
+<h3>6.2 İki kişilik ekip</h3>
+<table>
+<thead>
+<tr>
+<th>Kişi</th>
+<th>Görev</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A — Görüşmeci</strong></td>
+<td>Soruları sorar, takip dallarını yönetir, sohbeti tutar, zamanı izler; fiyat sorusunu yanıtlar (hazır metinle).</td>
+</tr>
+<tr>
+<td><strong>B — Not tutucu + belge/fotoğraf</strong></td>
+<td>Görüşme Not Formu, Belge Envanter Formu, fotoğraf (izinle), malzeme izi formları, sayısal sağlama kaydı; P0 kartını canlı işaretler; "eksik kaldı" diye A'ya yapışkan not verir.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Üç kişi varsa:</strong> C, sahip oturumu sürerken depo sorumlusuyla <strong>gözlem turu + sayısal sağlama + iz (a)/(b)</strong> işlerini paralel yürütür; A ve B sonra depo sorularına geçer. Paralel oturumda aynı kişiye iki ekip üyesi aynı anda soru sormaz.</p>
+<hr>
+<h2>7. Açılış ve Kapanış Metinleri (birebir okunabilir)</h2>
+<h3>7.1 Açılış (~1 dakika)</h3>
+<blockquote>
+<p>"Merhaba, vakit ayırdığınız için teşekkür ederiz. Bugünkü amacımız, malzemenin firmanıza girişinden şantiyede kullanılmasına kadar işlerin <strong>bugün nasıl yürüdüğünü</strong> yerinde anlamak. Bunu, size gerçekten uyacak bir sistemin ne yapması gerektiğini doğru çıkarmak için yapıyoruz. <strong>Kimseyi denetlemek ya da değerlendirmek için burada değiliz; amacımız işinizi kolaylaştırmak.</strong>
+Doğru ya da yanlış cevap yok. "Bilmiyorum" ya da "kâğıt üstünde böyle ama aslında şöyle oluyor" demeniz bizim için en değerli bilgi.
+Anlattıklarınızı ve göreceğimiz belgeleri yalnızca bu çalışma için kullanacağız, kimseyle paylaşmayacağız; notlarımıza isim yazmıyoruz. Bazı belgelerin ya da alanların fotoğrafını çekmek isteyebiliriz; her seferinde izninizi alacağız, isterseniz isim ve tutarları kapatabiliriz.
+Yaklaşık <strong>[2 saat / yarım gün / bir gün]</strong> kalacağız. Başlamadan önce, sizin bu çalışmadan beklentinizi duymak isteriz."</p>
+</blockquote>
+<h3>7.2 Kapanış (~1–2 dakika)</h3>
+<blockquote>
+<p>"Çok teşekkür ederiz, bugün çok şey öğrendik. Doğru anladığımızdan emin olmak için üç şeyi özetlemek istiyorum: <strong>[1 …] [2 …] [3 …]</strong>. Eksik ya da yanlış bir şey var mı?
+Önümüzdeki adımlar şöyle:
+1. <strong>[4 Aralık Cuma]</strong>'ya kadar notlarımızı toparlayıp size kısa bir <strong>eksik belge listesi</strong> göndereceğiz. Şimdi bıraktığımız listedeki belgeleri, mümkünse isim ve kişisel bilgileri kapatarak <strong>[9 Aralık Çarşamba]</strong>'ya kadar iletirseniz çok yardımcı olur.
+2. Birkaç konuyu <strong>[kişi/rol]</strong> ile kısa bir telefonla tamamlamamız gerekebilir; <strong>[mali müşavirinizle]</strong> e-irsaliye konusunu teyit etmemize izin verir misiniz?
+3. <strong>Bir hafta içinde</strong> size bir <strong>kapsam önerisi</strong> getireceğiz; belgeler tamamlandıktan sonra da <strong>yaklaşık iki hafta içinde yazılı ve kalem kalem teklif</strong> sunacağız. Sunum için hangi gün ve kimlerin katılımıyla uygun olur?
+Bugün söylediğiniz hiçbir şey firmanız dışında paylaşılmayacak. Tekrar teşekkürler."</p>
+</blockquote>
+<h3>7.3 Fiyat sorulursa (tek cümle)</h3>
+<blockquote>
+<p>"Bugün kesin rakam vermemiz doğru olmaz; fiyat, bugün gördüklerimize göre kapsamı netleştirince belli olacak. Size <strong>farklı kapsamlarda seçenekli</strong> bir çerçeve getireceğiz." → Ayrıntı için "Fiyat sorulursa yanıt sayfası".</p>
+</blockquote>
+<hr>
+<h2>8. Çalışanların Tehdit Algısına Karşı Dil Önerileri</h2>
+<table>
+<thead>
+<tr>
+<th>Demeyin</th>
+<th>Bunun yerine deyin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Sizi / işleyişi kontrol edeceğiz."</td>
+<td>"İşin nasıl yürüdüğünü sizden öğrenmek istiyoruz."</td>
+</tr>
+<tr>
+<td>"Stok farkı, kaçak, eksik mal…"</td>
+<td>"Kayıtla rafın tutmadığı durumlar."</td>
+</tr>
+<tr>
+<td>"Hata yapıyor musunuz?"</td>
+<td>"En son ne zaman işler planlandığı gibi gitmedi?"</td>
+</tr>
+<tr>
+<td>"Neden böyle yapıyorsunuz?"</td>
+<td>"Bu şekilde yapmanın size kolaylığı ne?"</td>
+</tr>
+<tr>
+<td>"Bu sistem sizin işinizi yapacak / otomasyon."</td>
+<td>"Bu sistem aynı şeyi iki kez yazmanızı, telefonla sürekli 'şundan kaç tane var' sorulmasını azaltmak için."</td>
+</tr>
+<tr>
+<td>"Saymamız lazım."</td>
+<td>"İzin verirseniz üç malzemede kayıtla rafa birlikte bakalım; amaç sistemi nasıl kuracağımızı anlamak."</td>
+</tr>
+<tr>
+<td>"Bu yasal değil / bu irsaliye kesilmeli."</td>
+<td>(Hiçbir şey demeyin; nota yazın. Sahiple sonra: "Sistem bu belgeyi de üretebilir.")</td>
+</tr>
+<tr>
+<td>"Yanlış."</td>
+<td>"Anladım, bu bilgi çok işimize yarıyor."</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Davranış ilkeleri</strong>
+- Önce dinle, sonra sor; anlatırken not almayı yavaşlat, bitince sayıları teyit et.
+- Kişiyi "uzman" konumuna koy: "Bunu en iyi siz bilirsiniz, bana gösterir misiniz?"
+- Bir rolün anlattığını diğerine <strong>"falanca böyle dedi"</strong> diye aktarma; ÇK sorusunu nötr sor.
+- Fark/kayıp bulunursa kişiyi suçlayıcı yorum yapma; yalnız sayıyı yaz.
+- Sistemin kişiye faydasını tek cümleyle söyle: "Akşam evrak toplamak yerine telefondan bir fotoğrafla bitecek gibi."</p>
+<hr>
+<h2>9. "Mutlaka Çıkmadan Önce" — P0 Kartı (tek sayfa, cepte taşınır)</h2>
+<blockquote>
+<p>Bu kart, Ziyaret Sonu Kontrol Listesi'nin 22 maddesiyle <strong>birebir aynıdır</strong> (tek kaynak). 🔴 = teklif kuralındaki "teklif yok" maddesi.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>☐</th>
+<th>#</th>
+<th>Bilgi</th>
+<th>Soru</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐</td>
+<td>1 🔴</td>
+<td>Satış/sevkiyat var mı, payı; depodan mı doğrudan mı</td>
+<td>SAH-P0-01 (satış varsa SEV-P0-01/02/04)</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>2 🔴</td>
+<td>Muhasebe iç/dış + program/sürüm + entegrasyon seviyesi</td>
+<td>MUH-P0-01 · SAH-P0-02 · Müşavir kartı ①⑥</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>3 🔴</td>
+<td>e-İrsaliye/İDİS durumu · firma irsaliye kesiyor mu</td>
+<td>MUH-P0-02 · Müşavir kartı ②③④</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>4 🔴</td>
+<td>Karar verici</td>
+<td>SAH-P0-04</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>5</td>
+<td>Bütçe ve zaman beklentisi · başarı kriteri</td>
+<td>SAH-P0-04 · SAH-P0-03</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>6 🔴</td>
+<td>Lokasyon sayısı ve tipleri</td>
+<td>SAH-P0-05 · DEP-P0-02</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>7 🔴</td>
+<td>Kullanıcı sayısı ve rolleri</td>
+<td>SAH-P0-06</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>8</td>
+<td>Malzeme kalemi sayısı · kayıt aracı</td>
+<td>DEP-P0-03</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>9</td>
+<td>Günlük hareket · aylık irsaliye · doğrudan şantiye oranı</td>
+<td>DEP-P0-07 · SAT-P0-03</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>10</td>
+<td>Çoklu birim / dönüşüm</td>
+<td>DEP-P0-04</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>11</td>
+<td>Transfer tek/iki adım · belgesi</td>
+<td>DEP-P0-05</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>12</td>
+<td>Eksi stok · kayıtsız çıkış</td>
+<td>DEP-P0-06</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>13</td>
+<td>İrsaliye birden fazla şantiyeye bölünüyor mu</td>
+<td>SAT-P0-02</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>14</td>
+<td>Düzeltme kuralı · dönem kapama</td>
+<td>MUH-P0-03 · Müşavir kartı ⑤</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>15</td>
+<td>Depoya girmeyen malzeme · sarf anı</td>
+<td>SAN-P0-01 · SAN-P0-05</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>16</td>
+<td>Proje/maliyet merkezi · taşeron malzemesi</td>
+<td>SAN-P0-02 · SAN-P0-03</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>17</td>
+<td>Şantiyede internet (gözlem) · cihaz</td>
+<td>SAN-P0-04</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>18</td>
+<td>Değer takibi · onay kuralları</td>
+<td>SAH-P0-07 · SAH-P0-08</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>19</td>
+<td>Geçmiş veri · açılış sayımı</td>
+<td>SAH-P0-09</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>20</td>
+<td>Sayım ve fark · iade/fire/kayıp ayrımı</td>
+<td>DEP-P0-08 · DEP-P0-09</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>21</td>
+<td>ROI baz: kayıp/fark tahmini · yıllık stoklu alım · ortalama stok değeri · personel maliyeti</td>
+<td>SAH-P0-10 · MUH-P0-05</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>22</td>
+<td>Kantar / kabul farkı · gelen e-irsaliye · (satış varsa) satış tartımı ve irsaliye kaynağı</td>
+<td>TES-P0-02 · MUH-P0-04 · SEV-P0-04</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>İz</td>
+<td>Malzeme izi (a) giriş · (b) transfer/çıkış · (c) iade/fire/sayım farkı</td>
+<td>__/3</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Son</td>
+<td>Belge talep listesi bırakıldı · teslim tarihi · takip görüşmesi tarihi</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>10. Malzeme İzi Testi (3 hareket)</h2>
+<p><strong>Amaç:</strong> Beyanı belgeyle doğrulamak. Her iz için ayrı bir Malzeme İzi Formu doldurulur. Belgeler <strong>izinle</strong> fotoğraflanır, kişisel veriler kapatılır.</p>
+<p><strong>Seçim kuralı:</strong> Hareketi firma değil ekip seçer. Bir izi <strong>belgeden kayda</strong> (ileri: irsaliyeden deftere/Excel'e), bir izi <strong>kayıttan belgeye</strong> (geri: Excel satırından irsaliyeye) yürüt. Son 2 hafta içinden, mümkünse farklı malzeme tiplerinden (biri dökme/tonajlı, biri adetli) seç.</p>
+<table>
+<thead>
+<tr>
+<th>İz</th>
+<th>Başlangıç</th>
+<th>Takip edilecek adımlar</th>
+<th>Kontrol edilecekler</th>
+<th>Doğrulanan karar noktası</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>(a) Tedarikçi girişi</strong></td>
+<td>Son 2 haftadan bir gelen irsaliye (tercihen doğrudan şantiyeye gelen + depoya gelen birer örnek)</td>
+<td>İrsaliye → teslim alan imzası → depo/şantiye kaydı (defter/Excel) → muhasebeye iletim → fatura eşleşmesi</td>
+<td>Miktar ve birim her adımda aynı mı · kayıt kaç gün sonra yapılmış · irsaliye tek şantiyeye mi ait · kantar fişi/fark var mı · fatura ile tutuyor mu</td>
+<td>Bölünen irsaliye · çoklu birim/katsayı · kabul farkı · gelen e-irsaliye · depoya girmeyen malzeme</td>
+</tr>
+<tr>
+<td><strong>(b) Şantiyeye transfer / çıkış</strong></td>
+<td>Stok kaydından rastgele bir çıkış satırı (geri iz)</td>
+<td>Kayıt satırı → çıkış/transfer belgesi (fiş, sevk irsaliyesi, mesaj) → şantiyede teslim → sarf/proje maliyetine yazılma</td>
+<td>Gönderen ve alan kaydı ayrı mı · gönderilen = ulaşan mı · belge türü (kâğıt/e-irsaliye/yok) · proje bilgisi var mı</td>
+<td>Tek/iki adımlı transfer · firma irsaliye düzenliyor mu · proje/maliyet merkezi · sarf anı</td>
+</tr>
+<tr>
+<td><strong>(c) İade, fire veya sayım farkı</strong></td>
+<td>Son sayım listesindeki bir fark veya son iade/fire/kayıp tutanağı ya da düzeltilmiş bir kayıt</td>
+<td>Olay → tutanak/not → kim onayladı → kayda nasıl yansıdı (silme mi, ters kayıt mı) → muhasebeye etkisi</td>
+<td>Onay var mı · fire/kayıp ayrımı · düzeltme yöntemi · eksi bakiye oluşmuş mu</td>
+<td>Eksi stok · geriye dönük düzeltme · onay akışı · fire/hurda/kayıp türleri</td>
+</tr>
+<tr>
+<td><strong>(d) Satış/sevk — yalnız koşullu</strong></td>
+<td>Son satış sevk irsaliyesi</td>
+<td>Müşteri siparişi → yükleme → tartım/kantar fişi → sevk irsaliyesi/e-irsaliye → teslim imzası → satış faturası</td>
+<td>Stoktan mı çıkmış · kantar fişi ile irsaliye aynı programdan mı · kim kesmiş</td>
+<td>Satış kapsamı, müşteri kartı, e-irsaliye düzenleme</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Kayıt kuralı:</strong> Her adım için: belge türü/no (son 4 hane yeter) · kim (rol) · nerede kayıtlı · miktar + birim · tarih · fotoğraf no · ✓/✗. İz yarıda kalırsa kaldığı adımı ve nedenini yaz ("irsaliye kayıp", "kayıt yok") — bu da bulgudur.</p>
+<hr>
+<h2>11. Sayısal Sağlama Prosedürü (3–5 kalem, 15–30 dk)</h2>
+<blockquote>
+<p>Amaç denetim değil, kayıtların güvenilirliği hakkında örnek veri toplamaktır. <strong>İzin alınmadan yapılmaz.</strong> 3–5 kalem firmanın genelini temsil etmez; genelleme yapılmaz.</p>
+</blockquote>
+<ol start="0">
+<li><strong>2 saatlik ziyarette yapılmaz</strong> (takip görüşmesine kalır).</li>
+<li><strong>İzin ve kaynak:</strong> Depo sorumlusundan izin al. "Güncel stok" hangi kayıtta (defter, Excel, program)? Birden fazlaysa hepsini not et.</li>
+<li><strong>Kalem seçimi (kayda bakmadan önce):</strong> 1 adetli/küçük (hırdavat, elektrik) · 1 birim dönüşümlü (seramik kutu/m², kablo metre, demir boy/ton) · 1 açık alan/dökme (tuğla paleti, kum) · varsa 1 yüksek değerli · varsa 1 sık hareketli.</li>
+<li><strong>Önce kayıttaki miktarı al:</strong> Miktar, birim, son kayıt tarihi; ekran/sayfa fotoğrafı.</li>
+<li><strong>Birlikte say:</strong> Birimi kayıttaki birime çevir. Sayılamayan (dökme) kalemde "tahmini" yaz.</li>
+<li><strong>Açık hareketleri sor:</strong> "Bugün/dün giriş-çıkış olup henüz yazılmayan var mı?" Varsa "açıklanan fark" olarak ayrı yaz.</li>
+<li><strong>Kaydet:</strong> Ölçek ve ROI Baz Veri Formu'ndaki sağlama tablosuna: kalem · kayıt · fiziksel · birim · fark · fark % · açıklanan · açıklanamayan · not.</li>
+<li><strong>Yorumlama:</strong> Bulgu kalem bazında "sahada doğrulandı" olarak yazılır. Fark çıkarsa yorum yapılmaz: "Teşekkürler, sistemi tasarlarken çok işimize yarayacak."</li>
+</ol>
+<hr>
+<h2>12. Gözlem Planı</h2>
+<table>
+<thead>
+<tr>
+<th>Gözlem noktası</th>
+<th>Neye bakılır</th>
+<th>Nasıl kaydedilir</th>
+<th>Bağlı soru</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Depo yerleşimi</td>
+<td>Kapalı/açık alan, bölümler, giriş-çıkış kapıları</td>
+<td>Gözlem formunda kroki + 2–3 genel fotoğraf</td>
+<td>DEP-P0-02</td>
+</tr>
+<tr>
+<td>Raf/alan düzeni</td>
+<td>Raf/bölge numarası var mı, kullanılıyor mu</td>
+<td>☐ var ☐ yok ☐ var ama kullanılmıyor</td>
+<td>DEP-P0-02</td>
+</tr>
+<tr>
+<td>Etiketleme</td>
+<td>Malzeme/raf etiketi, ürün barkodu, demir etiketi</td>
+<td>Ürün etiketi fotoğrafı (barkodlu ürün oranı)</td>
+<td>DEP-P1-05, SAN-P1-03</td>
+</tr>
+<tr>
+<td>Mal kabul noktası</td>
+<td>Tartı/kantar, sayma alanı, teslim belgesi imzalanan yer</td>
+<td>Varsa canlı teslimatı izle (müdahale etme)</td>
+<td>TES-P0-01/02</td>
+</tr>
+<tr>
+<td>Belge saklama</td>
+<td>İrsaliyeler nerede, klasör/kutu düzeni, kaç aylık</td>
+<td>Klasör sırtı fotoğrafı (içerik değil)</td>
+<td>SAT-P0-03</td>
+</tr>
+<tr>
+<td>İnternet/mobil sinyal</td>
+<td>Depo içi, açık alan, şantiye — operatör, çubuk, hız testi</td>
+<td>Her lokasyon için ayrı satır</td>
+<td>SAN-P0-04</td>
+</tr>
+<tr>
+<td>Kullanılan cihazlar</td>
+<td>PC, yazıcı, etiket yazıcı, telefonlar (şirket/kişisel)</td>
+<td>Sayı ve tür</td>
+<td>DEP-P1-05, SAN-P0-04</td>
+</tr>
+<tr>
+<td>Açık alan stokları</td>
+<td>Sorumlusu, koruma, sayılabilirlik</td>
+<td>Fotoğraf + "sayılabilir/tahmini" notu</td>
+<td>DEP-P0-02, TES-P2-01</td>
+</tr>
+<tr>
+<td>Depo erişimi</td>
+<td>Kilit, anahtar kimde, sorumlu yokken giriş</td>
+<td>☐ kilitli ☐ açık · anahtar: rol</td>
+<td>DEP-P0-06</td>
+</tr>
+<tr>
+<td>Şantiye konteyneri</td>
+<td>Ayrı stok var mı, düzen, sorumlu</td>
+<td>Şantiye gözlem formu</td>
+<td>SAN-P0-05</td>
+</tr>
+<tr>
+<td>Kayıt anı (fırsat olursa)</td>
+<td>Bir giriş/çıkış kaydı kaç dakikada yazılıyor</td>
+<td>Saatle ölç</td>
+<td>DEP-P0-07</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fotoğraf kuralı:</strong> Kişi yüzü, plaka, isim, imza çekilmez ya da sonradan maskelenir. Her fotoğraf Belge Envanter Formu'nda numaralanır.</p></section>
+<section class="doc"><h1>Saha Kartı — Rol Bazlı Sorular (2 Aralık 2026)</h1>
+<p><strong>Kullanım:</strong> Rol başına 1–2 sayfa. Notlar Görüşme Not Formu'na <strong>soru ID</strong> ile yazılır. Her cevaptan sonra: "Bunun bir örneğini görebilir miyim?" Görülürse <strong>D</strong>, görülmezse <strong>B</strong>.
+<strong>★2S</strong> = 2 saatlik ziyarette de sorulur (26 soru). <strong>[ÇK]</strong> = başka rolden doğrulama sorusu; aynı kişi iki rolü üstleniyorsa sorma. <strong>Koşullu</strong> = yalnız koşul varsa.</p>
+<p><strong>Kurallar</strong>
+- <strong>Satış varsa:</strong> Sevkiyat 01, 02, 04 ★2S olur; Satın Alma 02 ve 03 telefona kalır.
+- <strong>Muhasebe kişisi sahadaysa:</strong> SAH-P0-02'yi atla. <strong>Muhasebe dışarıdaysa:</strong> SAH-P0-02'yi sor, sahip oturumu sonunda mali müşaviri 10 dk hoparlörle ara (son sayfadaki kart).
+- <strong>Bir kişi her şeyi yapıyorsa:</strong> Sahip → Depo → (Satın Alma + Şantiye + Teslim aynı kişiye, 15 dk) → mali müşavir telefonu.
+- Fiyat sorulursa: "Bugün kesin rakam vermemiz doğru olmaz; kapsamı netleştirince seçenekli bir çerçeve getireceğiz."</p>
+<hr>
+<h2>SAHİP / GENEL MÜDÜR (SAH) — ilk 4 soru ilk 15 dakikada</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Soru</th>
+<th>Eğer → ise</th>
+<th>Kanıt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SAH-P0-01 ★2S</strong></td>
+<td>Aldığınız malzemenin ne kadarını kendi şantiyelerinizde kullanıyorsunuz, ne kadarını başkalarına satıyor ya da gönderiyorsunuz (kabaca %)? Satılan malzeme önce deponuza mı giriyor, doğrudan müşteriye mi gidiyor?</td>
+<td>Satış ≈ 0 → Sevkiyat'tan yalnız SEV-P0-03. · Satış anlamlı → SEV-P0-01/02/04 ★2S; kendi ürettiği malzeme (ocak, santral) varsa ruhsatı sor.</td>
+<td>Son satış irsaliyesi/faturası (tutar kapalı)</td>
+</tr>
+<tr>
+<td>SAH-P0-02 [ÇK]</td>
+<td>Fatura ve irsaliyeleriniz elektronik mi, kâğıt mı? Muhasebenizi kim yürütüyor — içeride biri mi, mali müşavir mi?</td>
+<td>Muhasebe dışarıda → oturum sonunda müşaviri ara (kart). · Muhasebe kişisi sahada → bu soruyu atla.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>SAH-P0-03 ★2S</strong></td>
+<td>Bu işi neden şimdi düşünüyorsunuz? Malzemeyle ilgili sizi en çok rahatsız eden son olay neydi? 6 ay sonra neyi değiştirirse "başarılı" dersiniz?</td>
+<td>Kriter ölçülemiyorsa → "Bunu bir sayıyla nasıl görürüz?" · Her durumda: "Daha önce bir program/yöntem denediniz mi?"</td>
+<td>Olayın belgesi (varsa)</td>
+</tr>
+<tr>
+<td><strong>SAH-P0-04 ★2S</strong></td>
+<td>Bu kararı kim verecek, başka kimin onayı gerekir? Bütçe için aklınızda bir çerçeve var mı — aylık ödenen hazır program mı, bir kerelik proje mi? Ne zaman başlamak istersiniz?</td>
+<td>Karar verici başkası → onunla görüşme iste. · Rakam vermezse zorlama; tarih &lt; 2 ay → pilot notu.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>SAH-P0-05 ★2S</strong></td>
+<td>Kaç aktif şantiyeniz, kaç depo ya da malzeme alanınız var? Bir-iki yılda değişir mi, kışın?</td>
+<td>3+ şantiye → transfer ve internet soruları ağırlıklı. · Mevsimsel dalgalanma → devreye alma zamanı notu.</td>
+<td>Şantiye listesi (kodla)</td>
+</tr>
+<tr>
+<td><strong>SAH-P0-06 ★2S</strong></td>
+<td>Sistemi kimler kullanacak, rol bazında kaç kişi (depo, şantiye, satın alma, muhasebe, yönetici, bekçi)? Bugün malzeme kaydıyla kaç kişi, haftada kaç saat uğraşıyor?</td>
+<td>Usta/bekçi de teslim alıyor → "Sisteme girmeli mi, sadece adı mı yazılsın?" · Taşeron da kullanacaksa ayrı say.</td>
+<td>İsimsiz rol listesi</td>
+</tr>
+<tr>
+<td><strong>SAH-P0-07 ★2S</strong></td>
+<td>Stoğu yalnız miktar olarak mı görmek istersiniz, yoksa "kaç liralık mal var, hangi şantiyeye ne kadarlık gitti" de mi?</td>
+<td>Şantiye maliyeti istiyorsa → "Yaklaşık tutar yeter mi, muhasebeyle birebir mi?" · Yalnız miktar → tutar kapsam dışı.</td>
+<td>Mevcut tutarlı rapor</td>
+</tr>
+<tr>
+<td><strong>SAH-P0-08 ★2S</strong></td>
+<td>Alımı, fireyi, kaybı, sayım farkını kim onaylıyor? Tutara göre değişiyor mu? Sizin bilginiz olmadan ne yapılmamalı?</td>
+<td>Onay yok → "Olmasını ister misiniz, hangi işlemlerde?" · Tutar eşiği var → eşiği yaz.</td>
+<td>İmzalı onay/tutanak</td>
+</tr>
+<tr>
+<td><strong>SAH-P0-09 ★2S</strong></td>
+<td>Yeni sisteme eski kayıtlardan neyi taşımak istersiniz? Başta tüm depo ve şantiyelerde sayım yapılabilir mi, kim yapar, kaç gün? Bir süre paralel gidilebilir mi?</td>
+<td>Geçmiş hareketler de → kaç yıllık, temizliği kim yapacak? · Geçmiş yalnız defter/WhatsApp'ta → açılış sayımı öner.</td>
+<td>Aktarılacak dosya listesi</td>
+</tr>
+<tr>
+<td><strong>SAH-P0-10 ★2S</strong></td>
+<td>Geçen yıl kayıp, çalınma, fire, mükerrer alım yüzünden kabaca ne kaybettiniz? Son sayımda fark ne kadardı? Geçen yıl malzemeye toplam ne harcadınız? Depo ve şantiyelerde ortalama kaç liralık malzeme durur? Depo/büro personelinin aylık maliyeti kabaca ne?</td>
+<td>Rakam verirse → <strong>B</strong> yaz, depo ve muhasebeyle karşılaştır. · "Bilmiyorum" → sayısal sağlama önem kazanır.</td>
+<td>Sayım/kayıp tutanağı</td>
+</tr>
+<tr>
+<td>SAH-P1-01</td>
+<td>Daha önce bir program, Excel düzeni ya da yöntem denendi mi? Neden bırakıldı?</td>
+<td>"Zor geldi" → kim, neden zorlandı? · "Pahalıydı" → bütçe ipucu.</td>
+<td>Eski dosya/ekran</td>
+</tr>
+<tr>
+<td>SAH-P1-02</td>
+<td>Veriler nerede tutulsun — kendi sunucunuz, Türkiye'de bulut, fark etmez mi? Sistem işlerinize bakan biri var mı? Destek beklentiniz (mesai içi / 7-24)? Yazılımın kodu sizde mi kalmalı?</td>
+<td>Yurt dışı bulut kabul → kişisel veri belgeleri ayrı kalem. · Kendi sunucu → yedekleme kimde?</td>
+<td>Sunucu/BT gözlemi</td>
+</tr>
+<tr>
+<td>SAH-P1-03</td>
+<td>Sistemi en çok kim benimser, kim zorlanır? Eğitime kim, ne kadar zaman ayırabilir? Saha personeli ne sıklıkla değişiyor?</td>
+<td>Bir rol zorlanır → fotoğraf ağırlıklı, az alanlı giriş notu. · Personel sık değişiyor → kullanıcı aç/kapa, zimmet devri.</td>
+<td>—</td>
+</tr>
+<tr>
+<td>SAH-P1-04</td>
+<td>Her sabah önünüzde hangi 3 bilgi olsa işiniz kolaylaşır? Bugün bunu nasıl, ne kadar sürede alıyorsunuz?</td>
+<td>"Telefonla sorarım" → kişiye bağımlılık notu. · "Stoksuz kalmamak" → kritik seviye uyarısı.</td>
+<td>Mevcut rapor</td>
+</tr>
+<tr>
+<td>SAH-P1-05</td>
+<td>Malzeme dışında şunlar da olsun ister misiniz: alet/makine zimmeti, kalıp-iskele, yakıt, satın alma talebi? Hangisi ilk sürümde şart?</td>
+<td>"Hepsi şart" → 1-2-3 diye sıralat. · İsteneni ilgili role ayrıntılı sor.</td>
+<td>—</td>
+</tr>
+<tr>
+<td>SAH-P2-01</td>
+<td>Kişisel veri aydınlatma metniniz var mı? Teslimde fotoğraf, teslim alanın adı uygun mu; konum ister misiniz, neden?</td>
+<td>Konum isteniyor → "yalnız kayıt anında" önerisi. · Islak imza isteniyor → "kullanıcı + saat yeterli mi?"</td>
+<td>Aydınlatma metni</td>
+</tr>
+</tbody>
+</table>
+<div style="page-break-after: always;"></div>
+
+<h2>DEPO SORUMLUSU / AMBAR (DEP) — depoda, belgelerin başında</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Soru</th>
+<th>Eğer → ise</th>
+<th>Kanıt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>DEP-P0-01 ★2S</strong></td>
+<td>Bu hafta gelen bir malzemeyi ve çıkan bir malzemeyi baştan sona anlatır mısınız? Kim getirdi, kim aldı, nereye yazıldı, kâğıdı nerede? Birlikte bakabilir miyiz?</td>
+<td>Kayıt henüz yok → "Genelde kaç gün sonra yazılıyor?" · Birden fazla kayıt yeri → hangisi "doğru"?</td>
+<td>İrsaliye + kayıt satırı + çıkış fişi (iz a, b)</td>
+</tr>
+<tr>
+<td><strong>DEP-P0-02 ★2S</strong></td>
+<td>Malzeme hangi yerlerde duruyor — kapalı depo, açık alan, konteyner, araç, şantiye, taşeron? Kısa bir tur atabilir miyiz? Ararken nereye bakacağınızı nasıl biliyorsunuz; raf/bölge no var mı?</td>
+<td>Raf var ve kullanılıyor → raf bazlı takip istenir mi? · "Ben bilirim" → kişiye bağımlılık notu.</td>
+<td>Gözlem + fotoğraf</td>
+</tr>
+<tr>
+<td><strong>DEP-P0-03 ★2S</strong></td>
+<td>Stoğu nerede tutuyorsunuz — defter, Excel, program? Gösterebilir misiniz? Kaç kalem malzeme var? "X'ten kaç tane var?" desem kaç dakikada bulursunuz?</td>
+<td>Şantiye başına ayrı Excel → kaç dosya, sütunlar aynı mı, kim birleştiriyor, ayda kaç saat? · Kayıt WhatsApp'ta → hangi gruplar, geçmişte nasıl buluyorsunuz? (izinle anonim ekran)</td>
+<td>Dosya fotoğrafı/kopyası; arama süresini ölç</td>
+</tr>
+<tr>
+<td><strong>DEP-P0-04 ★2S</strong></td>
+<td>Demir, çimento, seramik ya da kablo: tedarikçi hangi birimle getiriyor, siz hangi birimle sayıyorsunuz, şantiyeye hangi birimle veriyorsunuz? Bir torba/kutu/boy kaç kilo-m²-metre; her tedarikçide aynı mı?</td>
+<td>Birimler farklı → katsayı listesi iste. · Katsayı tedarikçiye/teslime göre değişiyor → hangi malzemede, örnek belge.</td>
+<td>Aynı malzemenin irsaliye + kayıt + çıkış fişi</td>
+</tr>
+<tr>
+<td><strong>DEP-P0-05 ★2S</strong></td>
+<td>Depodan şantiyeye ya da şantiyeler arasında malzeme gidince gönderen mi yazıyor, alan mı, ikisi mi? Hangi belgeyle? Gönderilenle ulaşan tutmadığı oldu mu? Ayda kaç transfer?</td>
+<td>Belge yok/telefonla → iki adımlı transfer adayı (yorum yok). · Ayda 20+ transfer → gönderilenle ulaşan arasında kaç gün?</td>
+<td>Transfer fişi / irsaliye / mesaj</td>
+</tr>
+<tr>
+<td><strong>DEP-P0-06 ★2S</strong></td>
+<td>Kayıtta yokken malzeme verdiğiniz oluyor mu (irsaliye sonra geliyor gibi)? Siz yokken depodan alınabiliyor mu? Eksiye düşen kayıt gördünüz mü?</td>
+<td>Sık oluyor → "uyar ama izin ver" adayı; kim izinli? · Hiç olmuyor → Excel'de eksi bakiye ara.</td>
+<td>Eksi bakiye satırı; anahtar kimde</td>
+</tr>
+<tr>
+<td><strong>DEP-P0-07 ★2S</strong></td>
+<td>Normal günde kaç giriş, kaç çıkış/transfer? En yoğun saat? Bir kaydı yazmak kaç dakika; günde kaç saatiniz evrakla geçiyor? Aynı gün mü giriliyor, biriktirilip mi?</td>
+<td>Beyan ≠ kayıt sayısı → kayıttaki sayıyı esas al. · Sabah toplu çıkış → aynı anda kaç kişi kayıt girer?</td>
+<td>Son 1 haftanın satır sayısı</td>
+</tr>
+<tr>
+<td><strong>DEP-P0-08 ★2S</strong></td>
+<td>En son ne zaman, nasıl, kim saydı? Kayıtla tuttu mu, fark ne kadar? Farkı kim onayladı, nereye yazıldı?</td>
+<td>Dökme stok varsa → yığın nasıl ölçülüyor (göz kararı, alış−satış farkı, hacim)? Nem/savrulma firesi düşülüyor mu? · Sayım yoksa → iz (c) için son iade/kayıp olayını izle.</td>
+<td>Son sayım listesi</td>
+</tr>
+<tr>
+<td>DEP-P0-09</td>
+<td>Artan malzeme geri gelince, kırılınca, kaybolunca, hurdaya ayrılınca ne yazıyorsunuz? Fire, hurda, kayıp ayrı mı? Hurda satılıyor mu? Kabul edilen bir fire oranı var mı? Geçen yıl ne kadar düştü?</td>
+<td>Hepsi tek "fire" → ayrı tür + neden istenir mi? · İade kayda girmiyor → iade akışı gereksinimi.</td>
+<td>İade fişi, fire/kayıp tutanağı</td>
+</tr>
+<tr>
+<td>DEP-P1-01</td>
+<td>Malzemelere kod veriyor musunuz? Aynı malzeme farklı isimlerle yazılıyor mu ("12'lik demir", "nervürlü 12")? Ebat/marka ayrı kalem mi? Nasıl gruplarsınız?</td>
+<td>Kod yok → kod kuralı + aktarımda tekilleştirme. · Çok eş-ad → kart açma yetkisi kimde olmalı?</td>
+<td>10–20 satır örnek</td>
+</tr>
+<tr>
+<td>DEP-P1-02</td>
+<td>Aletler ve makineler kime veriliyor, nasıl takip ediliyor? Seri no kayıtlı mı? Arıza/kayıpta ne oluyor? Kaç adet?</td>
+<td>Takip istenmiyor → kapsam dışı. · Şantiyeye zimmet → transfer benzeri kayıt yeterli.</td>
+<td>Zimmet formu, demirbaş listesi</td>
+</tr>
+<tr>
+<td>DEP-P1-03</td>
+<td>Teslim alan, yazan ve sayan aynı kişi mi? Yanlış kaydı nasıl düzeltiyorsunuz — silip mi, üstünü çizip mi? Kim değiştirebiliyor?</td>
+<td>Aynı kişi → kontrol zaafı notu (yorum yok). · Silme/üzerine yazma → ters kayıt + değişiklik geçmişi.</td>
+<td>Düzeltilmiş kayıt örneği</td>
+</tr>
+<tr>
+<td>DEP-P1-04</td>
+<td>Bir malzemenin bittiğini nasıl fark ediyorsunuz? Malzeme yokluğundan iş durdu mu? "En az şu kadar bulunsun" listesi var mı?</td>
+<td>İş durdu → yılda kaç kez, kaç saat (<strong>B</strong>). · Liste var → kopya iste.</td>
+<td>Stoksuzluk örneği</td>
+</tr>
+<tr>
+<td>DEP-P1-05</td>
+<td>Depoda hangi cihazlar var (PC, yazıcı, etiket yazıcı, el terminali)? Ürünlerde barkod var mı? Kendi telefonunuzla kayıt uygun mu?</td>
+<td>Barkodlu ürün çok → barkod okutma değerli. · Kişisel telefon istemiyor → şirket cihazı.</td>
+<td>Cihaz/etiket fotoğrafı</td>
+</tr>
+<tr>
+<td>DEP-P1-06</td>
+<td>Yeni sistemde sizin için en önemli şey ne? Neyi kesinlikle istemezsiniz? Bugün sizi en çok ne zorluyor?</td>
+<td>"Çift iş olmasın" → eski kayıt ne zaman bırakılacak? · Denetlenme kaygısı → güvence dili.</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DEP-P2-01</td>
+<td>Tarihi geçen, nemlenen, bozulan malzeme oluyor mu? Seramik ton/kalibre, boya parti karışması sorun mu?</td>
+<td>Evet → hangi malzemelerde; parti takibi yalnız onlarda.</td>
+<td>Ürün etiketi</td>
+</tr>
+<tr>
+<td>DEP-P2-02</td>
+<td>Depoda size ait olmayan malzeme duruyor mu (emanet, müşteri malı, kiralık)? Ayrı mı tutuluyor?</td>
+<td>Var → sahiplik ayrımı; miktar/sıklık.</td>
+<td>Gözlem</td>
+</tr>
+<tr>
+<td>DEP-P2-03</td>
+<td>Miktarları küsuratlı yazıyor musunuz (2,35 ton, 12,5 m)? Açılmış kova, yarım makara dönünce nasıl yazılıyor?</td>
+<td>Küsurat yok ama birim ton/m³ → yuvarlama farkı notu.</td>
+<td>Kayıt örneği</td>
+</tr>
+</tbody>
+</table>
+<div style="page-break-after: always;"></div>
+
+<h2>SATIN ALMA (SAT)</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Soru</th>
+<th>Eğer → ise</th>
+<th>Kanıt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SAT-P0-01</td>
+<td>Şantiyeden ihtiyaç gelince malzeme gelene kadar ne oluyor? Son alımı anlatır mısınız? Talep ve sipariş yazılı mı, telefon mu, WhatsApp mı? Kısmi gelince kalanı kim takip ediyor?</td>
+<td>Kayıt istenmiyor → satın alma modülü kapsam dışı. · Yazılı talep/onay var → talep modülü adayı.</td>
+<td>Son talep + sipariş (isimler kapalı)</td>
+</tr>
+<tr>
+<td><strong>SAT-P0-02 ★2S</strong></td>
+<td>Tek sipariş/irsaliyeyle birden fazla şantiyeye malzeme alındığı oluyor mu? İrsaliye kimde kalıyor, maliyet nasıl bölünüyor?</td>
+<td>Evet → miktarla mı oranla mı, kim, ne sıklıkla? · Önce depoya alınıp dağıtılıyor → transfer akışı.</td>
+<td>Bölünmüş irsaliye/fatura</td>
+</tr>
+<tr>
+<td><strong>SAT-P0-03 ★2S</strong></td>
+<td>Kaç düzenli tedarikçi? Ayda kaç irsaliye geliyor; ne kadarı depoya, ne kadarı doğrudan şantiyeye? Bir aylık klasöre bakabilir miyiz?</td>
+<td>Doğrudan şantiye oranı yüksek → şantiyede mobil kayıt öncelikli. · Klasör yok → irsaliyeler nerede?</td>
+<td>Bir aylık klasör (yalnız sayım)</td>
+</tr>
+<tr>
+<td>SAT-P0-04</td>
+<td>Talep gelince önce depoda/başka şantiyede var mı diye bakılıyor mu? Varken yeniden alındığı oldu mu; son örnek ve kabaca tutarı?</td>
+<td>"Telefonla sorarım" → kişiye bağımlılık. · Örnek var → yılda kaç kez, tutar (<strong>B</strong>).</td>
+<td>Örnek alım belgesi</td>
+</tr>
+<tr>
+<td>SAT-P1-01</td>
+<td>Siparişten farklı malzeme/miktar gelince ne yapılıyor, kim karar veriyor?</td>
+<td>Kabul edilip sonra konuşuluyor → kabul miktarı ayrı tutulmalı. · İade ediliyor → iade belgesi.</td>
+<td>Fark tutanağı</td>
+</tr>
+<tr>
+<td>SAT-P1-02</td>
+<td>Siparişsiz "git al, hesaba yazsınlar" tedarikçi var mı? Sahada cepten/avansla küçük alımlar nasıl kayda giriyor?</td>
+<td>Yaygın → sipariş adımı isteğe bağlı. · Küçük alımlar kayda girmiyor → kapsamda mı?</td>
+<td>Cari ekstre / fiş</td>
+</tr>
+<tr>
+<td>SAT-P2-01</td>
+<td>Tedarikçiye iadede hangi belge kesiliyor, kim kesiyor? Fiyat farkı faturası geliyor mu? Şantiyeye gelen hatalı malzeme oradan doğrudan tedarikçiye mi dönüyor?</td>
+<td>İade irsaliyesi kesilmiyor → mali müşavir teyit listesine (yorum yok).</td>
+<td>İade irsaliyesi/faturası</td>
+</tr>
+</tbody>
+</table>
+<h2>MUHASEBE (MUH) — dışarıdaysa son sayfadaki Mali Müşavir Telefon Kartı</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Soru</th>
+<th>Eğer → ise</th>
+<th>Kanıt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>MUH-P0-01 ★2S</strong></td>
+<td>Muhasebe içeride mi, mali müşavirde mi? Hangi program, sürüm; bulutta mı, burada mı? Stok kartı ve hareketi programda tutuluyor mu? Excel'e alıp verebiliyor musunuz? Ekranı gösterebilir misiniz?</td>
+<td>Dış müşavir + masaüstü → Excel/dosya seviyesi gerçekçi. · Stok modülü var ama kullanılmıyor → neden (şantiyeden erişim yok, ek lisans pahalı, karmaşık, akışa uymuyor)? Kaç kullanıcıda ek lisans doğuyor?</td>
+<td>Sürüm ekranı, stok raporu, Excel örneği</td>
+</tr>
+<tr>
+<td><strong>MUH-P0-02 ★2S</strong></td>
+<td>e-İrsaliye mükellefi misiniz? Merkez→şantiye, şantiyeler arası, satış ve tedarikçiye iadede irsaliye kesiyor musunuz — kâğıt mı, e-irsaliye mi? Entegratör kim? Demir alımlarında İDİS kaydını kim yapıyor? Son kesilen irsaliyeyi gösterebilir misiniz?</td>
+<td>e-irsaliye mükellefi → transfer/çıkışta e-irsaliye gerekir mi, entegratör bağlantısı var mı? · Kesilmiyor ya da "emin değilim" → not et (yorum yok), mali müşavire teyit.</td>
+<td>Kesilen irsaliye/e-irsaliye; entegratör adı</td>
+</tr>
+<tr>
+<td><strong>MUH-P0-03 ★2S</strong></td>
+<td>Yanlış kayıt nasıl düzeltiliyor — silinerek mi, ters kayıtla mı? Ay/dönem kapatılıyor mu? Kapanıştan sonra düzeltme gelirse ne oluyor?</td>
+<td>Dönem kilidi var → kilit sonrası yalnız yetkili. · Serbest düzeltme → değişiklik geçmişi zorunlu.</td>
+<td>Düzeltme kaydı örneği</td>
+</tr>
+<tr>
+<td>MUH-P0-04</td>
+<td>Tedarikçi irsaliye ve faturaları size nasıl ulaşıyor (kâğıt, e-irsaliye, entegratör ekranı)? Gelen e-irsaliyeyi kim onaylıyor? Fatura–irsaliye eşleştirmesini kim yapıyor; geçen ay tutmayan oldu mu? Ayda kaç saat?</td>
+<td>Gelen e-irsaliye + entegratör bağlantısı → mal kabul taslağı otomatik opsiyonu. · Sık uyuşmazlık → örnek ve sıklık.</td>
+<td>Fatura + irsaliyesi; entegratör ekranı</td>
+</tr>
+<tr>
+<td>MUH-P0-05 [ÇK]</td>
+<td>Stok tutarı muhasebede nasıl izleniyor — stok değer raporu, yöntem (ortalama/FIFO)? Şantiye bazında maliyet çıkıyor mu? Geçen yılki toplam alım ve ortalama stok tutarı kabaca ne?</td>
+<td>Muhasebe zaten değerliyor → yazılımda miktar + bilgi amaçlı fiyat. · Sahiple çelişki → "Açık soru".</td>
+<td>Stok değer raporu</td>
+</tr>
+<tr>
+<td>MUH-P1-01</td>
+<td>Muhasebede stok kartları ve kodları var mı, kim veriyor? Depodaki isimlerle aynı mı? Proje ve tedarikçi kodları tanımlı mı, aynen kullanabilir miyiz?</td>
+<td>Kod temiz → ana kod olur. · İsimler farklı → eşleme + temizlik eforu.</td>
+<td>Stok/proje kodu listesi</td>
+</tr>
+<tr>
+<td>MUH-P1-02</td>
+<td>Ay sonu şantiye bazında maliyet ya da stok durumunu çıkarmak kaç saat sürüyor? Kimin için, neyi gösteriyor?</td>
+<td>Rapor yok → ihtiyacı sahiple teyit et. · Saatler sürüyor → hangi adım?</td>
+<td>Son rapor (tutar kapalı)</td>
+</tr>
+<tr>
+<td>MUH-P2-01</td>
+<td>Hurda satışı, fiyat farkı ya da iade faturası nasıl işleniyor? Stok miktarını mı etkiliyor, yalnız tutarı mı?</td>
+<td>Yalnız tutar → yazılımda miktar etkisi yok.</td>
+<td>İlgili fatura</td>
+</tr>
+</tbody>
+</table>
+<div style="page-break-after: always;"></div>
+
+<h2>ŞANTİYE ŞEFİ / TEKNİK OFİS (SAN) — yoksa sahibe/depoya sor, <strong>B</strong> işaretle, telefon randevusu al</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Soru</th>
+<th>Eğer → ise</th>
+<th>Kanıt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SAN-P0-01 ★2S</strong></td>
+<td>Şantiyeye malzeme depodan mı, tedarikçiden doğrudan mı geliyor? Depoya uğramayan malzeme (hazır beton, demir, kum) nereye, nasıl yazılıyor? Mikser irsaliyeleri nerede? Diğer şantiyelerde de aynı mı?</td>
+<td>Kayda girmiyor, yalnız fatura → "Kayda girsin ister misiniz?" · "Gelen = harcanan" → doğrudan sarf kaydı.</td>
+<td>Mikser irsaliyesi, kantar fişi</td>
+</tr>
+<tr>
+<td><strong>SAN-P0-02 ★2S</strong></td>
+<td>Bir malzemenin hangi şantiyeye/projeye mal olduğunu nasıl biliyorsunuz? Blok/kat/iş kalemi kırılımı lazım mı? Projeye yazılmayan (makine parkı, ofis) nereye yazılıyor? Depodaki malzeme şantiyeye çıkınca mı maliyet oluyor? Şantiyeler arası maliyet aktarılıyor mu?</td>
+<td>Yalnız şantiye bazında → lokasyon = proje yeterli. · Blok/kat/iş kalemi → kademeli maliyet merkezi (kapsam artar).</td>
+<td>Proje kodu listesi</td>
+</tr>
+<tr>
+<td><strong>SAN-P0-03 ★2S</strong></td>
+<td>Taşerona malzeme veriyor musunuz? Kimin üstünde görünüyor, artan ne oluyor? Fazla kullanım hakedişten kesiliyor mu, nasıl? Elektrik/tesisat malzemesini siz mi alıyorsunuz, taşeron mu?</td>
+<td>Verilip harcanmış sayılıyor → "teslim alan" alanı yeterli. · Taşeronda stok izleniyor / hakedişten kesiliyor → taşeron yeri + rapor + tutar.</td>
+<td>Teslim tutanağı, hakediş kesintisi</td>
+</tr>
+<tr>
+<td><strong>SAN-P0-04 ★2S</strong></td>
+<td>Şantiyede telefon interneti çekiyor mu, ne sıklıkla kesiliyor? Wi-Fi? Kayıt girecekler hangi telefonu kullanıyor (şirket/kişisel)? Günde kayda kaç dakika ayırabilirsiniz? Diğer şantiyelerde de aynı mı?</td>
+<td>Kesintili → çevrimdışı kayıt (maliyet artar); hangi şantiyeler? · Kayıt büroda sonradan → gecikme kabul mü?</td>
+<td><strong>Sinyal gözlemi</strong> (çubuk / hız testi)</td>
+</tr>
+<tr>
+<td>SAN-P0-05</td>
+<td>Malzeme ne zaman "harcandı" sayılıyor — gelince mi, imalatta mı? Şantiyede ayrı depo/konteyner var mı, sorumlusu kim? Hırdavat tek tek mi, toplu mu? Diğer şantiyelerde de aynı mı?</td>
+<td>"Gelince harcandı" → şantiye stoğu yok. · Şantiyede stok tutuluyor → şantiye yeri + ayrı sarf kaydı.</td>
+<td>Konteyner gözlemi</td>
+</tr>
+<tr>
+<td>SAN-P0-06 [ÇK]</td>
+<td>En son depodan/başka şantiyeden malzeme geldiğinde teslim aldığınızı nasıl bildirdiniz, bir yere yazıldı mı?</td>
+<td>Depoyla farklı anlatım → "Açık soru"; transfer belgesi iste.</td>
+<td>Teslim fişi / mesaj</td>
+</tr>
+<tr>
+<td>SAN-P1-01</td>
+<td>Kalıp, iskele kendinizin mi, kiralık mı? Hangi şantiyede ne kadar biliniyor mu? Kiralıkta eksik parça bedeli ödendi mi? Taşeronun kendi malı da duruyor mu?</td>
+<td>Öz mal, şantiyeler arası dönüyor → yer bazlı takip. · Kiralık + iade cezası → kiralık takibi (geri dönüş kalemi).</td>
+<td>Kira/iade tutanağı</td>
+</tr>
+<tr>
+<td>SAN-P1-02</td>
+<td>Yakıt nasıl alınıyor (istasyon, tanker, tank)? Makine bazında takip var mı? Yağ, yedek parça depoda mı?</td>
+<td>Makine bazlı takip → makine sayısı, sayaç/saat. · Araç üstü stok → araç da bir stok yeri.</td>
+<td>Yakıt defteri</td>
+</tr>
+<tr>
+<td>SAN-P1-03</td>
+<td>Demir/beton sertifika ve test raporları nerede saklanıyor, denetimde kaç dakikada bulunuyor? Demir bağ etiketleri okutuluyor/saklanıyor mu? Parti karışması sorun mu?</td>
+<td>Yalnız saklama → belge eki yeterli. · Etiket okutma sahada → etiket/bağ no alanı.</td>
+<td>Sertifika, etiket fotoğrafı</td>
+</tr>
+<tr>
+<td>SAN-P1-04</td>
+<td>Acil durumda onay beklemeden malzeme alınıyor mu (beton dökümü, arıza)? Sonra nasıl kayda geçiyor? İhtiyaç kime, nasıl iletiliyor?</td>
+<td>Sık → "sonradan onay" + geriye tarihli kayıt yetkisi. · Talep WhatsApp'tan → SAN-P1-05.</td>
+<td>Mesaj / fiş</td>
+</tr>
+<tr>
+<td>SAN-P1-05 (Koşullu: ana kanal WhatsApp)</td>
+<td>Malzeme konuşmaları WhatsApp gruplarında mı dönüyor? İsimleri kapatarak bir örnek görebilir miyiz?</td>
+<td>Ana kanal → hızlı, fotoğraflı giriş tasarımı.</td>
+<td>Anonim ekran (izinle)</td>
+</tr>
+<tr>
+<td>SAN-P2-01</td>
+<td>Kullanılan malzeme metrajla karşılaştırılıyor mu? Şantiye bitince kalan malzeme sayılıyor mu?</td>
+<td>İsteniyor → ileri faz notu.</td>
+<td>Metraj / kapanış listesi</td>
+</tr>
+</tbody>
+</table>
+<h2>SAHA TESLİM — formen, teslim alan, bekçi (TES)</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Soru</th>
+<th>Eğer → ise</th>
+<th>Kanıt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TES-P0-01</td>
+<td>En son teslim aldığınız malzemeyi anlatır mısınız: ne kontrol ettiniz, irsaliyeye ne yaptınız, irsaliye nereye gitti, şimdi nerede?</td>
+<td>İrsaliye kayboluyor/geç ulaşıyor → teslimde fotoğraf. · Kontrolsüz imza → not (yorum yok).</td>
+<td>İmzalı irsaliye nüshası</td>
+</tr>
+<tr>
+<td>TES-P0-02</td>
+<td>İrsaliye miktarı ile saydığınız/tarttığınız tutmayınca ne yapıyorsunuz? Kantar fişi geliyor mu; kendi kantarınız var mı, fiş kâğıt mı bilgisayardan mı? Beğenilmeyen malzeme geri gidiyor mu?</td>
+<td>Kendi kantarı + dijital çıktı → marka/program adı. · Yalnız kâğıt fiş → fotoğraf + tonaj alanı.</td>
+<td>Kantar fişi, fark/ret tutanağı</td>
+</tr>
+<tr>
+<td>TES-P0-03</td>
+<td>İrsaliyesiz ya da eksik belgeyle malzeme geliyor mu? Mesai dışında kim teslim alıyor, sonra ne oluyor? Fotoğraf çekiliyor mu?</td>
+<td>Oluyor → "belge bekleniyor" durumu. · Bekçi teslim alıyor → basit "teslim alındı + foto", ertesi gün onay.</td>
+<td>Örnek olay</td>
+</tr>
+<tr>
+<td>TES-P0-04 [ÇK]</td>
+<td>Depodan/konteynerden malzeme alırken imza atıyor musunuz, adınız yazılıyor mu? Sorumlu yokken alındığı oluyor mu?</td>
+<td>Depoyla farklı anlatım → "Açık soru".</td>
+<td>Çıkış defteri gözlemi</td>
+</tr>
+<tr>
+<td>TES-P1-01</td>
+<td>Telefonla fotoğraf çekip WhatsApp'tan göndermek kolay mı? Teslimde telefondan birkaç dokunuşla kayıt girebilir misiniz; sizi ne zorlar?</td>
+<td>Zorlanır → fotoğraf ağırlıklı giriş, kaydı başkası tamamlar.</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TES-P2-01</td>
+<td>Açık alanda gece duran malzeme var mı? Güvenlik nasıl; eksik fark ettiniz mi?</td>
+<td>Kayıp yaşandı → depo cevabıyla karşılaştır.</td>
+<td>Gözlem</td>
+</tr>
+</tbody>
+</table>
+<div style="page-break-after: always;"></div>
+
+<h2>SEVKİYAT / ŞOFÖR (SEV) — 01, 02, 04 yalnız satış varsa</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Soru</th>
+<th>Eğer → ise</th>
+<th>Kanıt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SEV-P0-01 ★2S (satış varsa)</strong></td>
+<td>Müşteriye malzeme nasıl gidiyor: sipariş kimden gelir, nereden yüklenir, hangi belge kesilir, teslimde ne imzalatılır? Son sevkiyatı belgeleriyle anlatır mısınız?</td>
+<td>Tedarikçiden doğrudan müşteriye → stok dışı sevk (ayrı kapsam). · Kantarla tartılıyorsa → SEV-P0-04.</td>
+<td>Satış sevk irsaliyesi</td>
+</tr>
+<tr>
+<td><strong>SEV-P0-02 ★2S (satış varsa)</strong></td>
+<td>Ayda kaç sevkiyat, kaç düzenli müşteri? Fiyatı kim belirliyor, satış faturası nereden kesiliyor? Rezerv edip sonra sevk ettiğiniz oluyor mu? Bir sipariş kaç seferde gidiyor? Ayda kaç irsaliye kesiyorsunuz?</td>
+<td>Fatura muhasebeden → yazılımda yalnız sevk miktarı. · Müşteri bazlı rapor isteniyor → müşteri kartı + rapor.</td>
+<td>Sevkiyat listesi (müşteri adı kapalı)</td>
+</tr>
+<tr>
+<td>SEV-P0-03</td>
+<td>Kendi aracınızla depodan şantiyeye ya da tedarikçiden taşırken yanınızda hangi belge oluyor? Tedarikçi irsaliyesi depoya/büroya ne zaman ulaşıyor?</td>
+<td>Belge yok → not (yorum yok), muhasebeyle teyit. · İrsaliye günlerce araçta → teslimde fotoğraf.</td>
+<td>Araçtaki belge</td>
+</tr>
+<tr>
+<td><strong>SEV-P0-04 ★2S (satış varsa)</strong></td>
+<td>Müşteriye giden malzeme nerede tartılıyor/ölçülüyor? Kantar fişiyle irsaliye aynı programdan mı çıkıyor, programın adı ne? Müşteri tonaja itiraz edince ya da malzeme geri gelince ne yapılıyor?</td>
+<td>Kantar programı irsaliyeyi kendisi kesiyor → yeni sistem kesmez, kantar çıktısını alır. · Fiş ayrı, irsaliye elle/muhasebede → satışta tonaj + irsaliye yeni sistemde.</td>
+<td>Satış kantar fişi + aynı sevkin irsaliyesi</td>
+</tr>
+<tr>
+<td>SEV-P1-01 [ÇK]</td>
+<td>Götürdüğünüz malzeme yolda kaldı, yanlış yere bırakıldı ya da eksik ulaştı mı? Ne yapıldı?</td>
+<td>Oldu → iki adımlı transfer gerekçesi güçlenir.</td>
+<td>—</td>
+</tr>
+<tr>
+<td>SEV-P2-01</td>
+<td>Araçlarda takip cihazı var mı? Sevkiyatı araçla eşleştirmek ister misiniz?</td>
+<td>Var ve isteniyor → sağlayıcı adı; ileri faz.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<div style="page-break-after: always;"></div>
+
+<h2>MALİ MÜŞAVİR TELEFON KARTI (muhasebe dışarıdaysa; ~10 dk, sahibin izniyle hoparlörle)</h2>
+<blockquote>
+<p>Açılış: "Merhaba, [firma] için malzeme takip sistemi hazırlıyoruz. [Sahip] Bey/Hanım'ın izniyle birkaç kısa teknik soru sormak istiyoruz. Tutar ya da ayrıntılı firma bilgisi istemiyoruz; yalnızca program, e-belge durumu ve cironun eşiğin üstünde mi altında mı olduğunu öğrenmek istiyoruz."</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Soru</th>
+<th>Cevap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>①</td>
+<td>Firmanın muhasebesi hangi programda, hangi sürümde? Stok modülü kullanılıyor mu?</td>
+<td></td>
+</tr>
+<tr>
+<td>②</td>
+<td>Firma e-Fatura / e-İrsaliye mükellefi mi, hangi tarihten beri? Entegratör kim?</td>
+<td></td>
+</tr>
+<tr>
+<td>③</td>
+<td>2025 brüt satış hasılatı 10 milyon TL e-irsaliye eşiğini aştı mı?</td>
+<td>☐ Evet ☐ Hayır ☐ Söylemedi</td>
+</tr>
+<tr>
+<td>④</td>
+<td>Firma İDİS (inşaat demiri izleme sistemi) kapsamında mı; 1 milyon TL e-irsaliye kuralı firmaya uygulanıyor mu?</td>
+<td></td>
+</tr>
+<tr>
+<td>⑤</td>
+<td>Ay/dönem kapanıyor mu; kapanıştan sonra bir düzeltme nasıl yapılıyor?</td>
+<td></td>
+</tr>
+<tr>
+<td>⑥</td>
+<td>Programdan stok kartı, cari ve proje kodu Excel'e alınıp içeri verilebiliyor mu? Örnek dosya paylaşabilir misiniz?</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Ulaşılamazsa: randevu tarihi ______ (en geç 48 saat). Eksik maddeler Ziyaret Sonu Kontrol aksiyon tablosuna kart numarasıyla (①–⑥) yazılır.</p></section>
+<section class="doc"><h1>Çıktı 3 — Temin Edilecek Belge, Dosya ve Örnek Kayıt Listesi</h1>
+<p><strong>Saha ziyareti:</strong> 2 Aralık 2026 · <strong>Hazırlanma:</strong> 30 Kasım 2026</p>
+<blockquote>
+<p>Belgeler firmanın ticari sırrıdır. <strong>Kişisel veri istenmez.</strong> İsim, TC kimlik no, telefon, imza, plaka ve gerekirse birim fiyat/tutar kapatılarak (kalemle üstü çizilerek, kâğıtla örtülerek veya sonradan maskelenerek) alınır. Fotoğraflar Belge Envanter Formu'nda numaralanır.
+<strong>Öncelik:</strong> P0 = ziyarette mutlaka görülmeli (en az fotoğraf) · P1 = ziyarette ya da sonraki 5 iş gününde · P2 = varsa, faydalı.
+<strong>Format kısaltmaları:</strong> Foto = telefonla fotoğraf · Kopya = kâğıt fotokopi/tarama · Excel = dosya kopyası · Ekran = ekran fotoğrafı/görüntüsü.</p>
+</blockquote>
+<hr>
+<h2>1. Belge Listesi</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Belge</th>
+<th>Neden gerekli</th>
+<th>Kimden</th>
+<th>Kaç örnek</th>
+<th>Format</th>
+<th>Öncelik</th>
+<th>Hassasiyet / anonimleştirme notu</th>
+<th>Bağlı soru</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Gelen irsaliye örnekleri</strong> (farklı tedarikçi ve malzeme tipi: dökme/tonajlı, adetli, demir, hırdavat)</td>
+<td>Belge alanları, birimler, bölünme, mal kabul imzası; malzeme izi (a)</td>
+<td>Depo / Saha teslim</td>
+<td>4–6 (en az 3 farklı tedarikçi)</td>
+<td>Foto</td>
+<td>P0</td>
+<td>Şoför adı, plaka, imza kapatılır; tutar gerekmez</td>
+<td>DEP-P0-01, DEP-P0-04, TES-P0-01</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>e-İrsaliye örneği</strong> (gelen; PDF görüntüsü veya entegratör ekranı)</td>
+<td>Gelen e-irsaliyenin otomatik çekilebilirliği</td>
+<td>Muhasebe</td>
+<td>1–2</td>
+<td>Ekran / PDF</td>
+<td>P0 (e-irsaliye geliyorsa)</td>
+<td>Tutarlar kapatılabilir</td>
+<td>MUH-P0-04</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Firmanın kestiği sevk irsaliyesi</strong> (merkez→şantiye, şantiye→şantiye)</td>
+<td>Firma irsaliye düzenliyor mu, kâğıt mı e-irsaliye mi; transfer belgesi</td>
+<td>Muhasebe / Depo</td>
+<td>1–2</td>
+<td>Foto / Ekran</td>
+<td>P0</td>
+<td>Alıcı/teslim alan adı kapatılır</td>
+<td>MUH-P0-02, DEP-P0-05</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Kantar / tartı fişi</strong></td>
+<td>Tonaj farkı, kantar entegrasyonu ihtiyacı</td>
+<td>Saha teslim / Depo</td>
+<td>1–2</td>
+<td>Foto</td>
+<td>P1 (dökme malzeme varsa P0)</td>
+<td>Plaka, şoför adı kapatılır</td>
+<td>TES-P0-02</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Hazır beton (mikser) irsaliyesi</strong></td>
+<td>Depoya girmeyen malzemenin kaydı, m³ ve sınıf alanları</td>
+<td>Şantiye</td>
+<td>1–2</td>
+<td>Foto</td>
+<td>P1</td>
+<td>Plaka, şoför adı kapatılır</td>
+<td>SAN-P0-01</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Fatura örneği</strong> (ilgili irsaliyesiyle birlikte)</td>
+<td>İrsaliye–fatura eşleştirmesi, fiyat/miktar farkı</td>
+<td>Muhasebe</td>
+<td>1–2 (+ eşleşen irsaliye)</td>
+<td>Foto / PDF</td>
+<td>P0</td>
+<td>Birim fiyat ve toplam kapatılabilir (değer takibi kararı için yalnız "fiyat alanı var mı" görülmesi yeterli)</td>
+<td>MUH-P0-04</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Çıkış/teslim fişi veya çıkış defteri sayfası</strong></td>
+<td>Çıkış kaydı alanları, teslim alan bilgisi, imza pratiği</td>
+<td>Depo</td>
+<td>Son 2 sayfa / 2–3 fiş</td>
+<td>Foto</td>
+<td>P0</td>
+<td>Teslim alan isim ve imzaları kapatılır</td>
+<td>DEP-P0-01, DEP-P0-06</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Transfer belgesi / transfer mesajı</strong></td>
+<td>Transfer tek/iki adım; belge var mı</td>
+<td>Depo / Şantiye</td>
+<td>1–2</td>
+<td>Foto / Ekran</td>
+<td>P0</td>
+<td>Mesajda isim ve telefonlar kapatılır</td>
+<td>DEP-P0-05, SAN-P0-06</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Mevcut stok Excel'leri / stok defteri</strong></td>
+<td>Mevcut veri yapısı, sütunlar, kalem sayısı, aktarım eforu</td>
+<td>Depo (şantiye Excel'leri varsa şantiyelerden)</td>
+<td>Tüm stok dosyaları (en az sütun başlıkları + 1 sayfa)</td>
+<td>Excel / Ekran</td>
+<td>P0</td>
+<td>Kişi isimli sütunlar silinebilir</td>
+<td>DEP-P0-03, SAH-P0-09</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Malzeme listesi / kod listesi</strong> (depo veya muhasebe)</td>
+<td>Kodlama, gruplama, mükerrer kart, aktarım</td>
+<td>Depo / Muhasebe</td>
+<td>Tam liste</td>
+<td>Excel</td>
+<td>P1 (ziyarette en az ekran: P0)</td>
+<td>Fiyat sütunları kaldırılabilir</td>
+<td>DEP-P1-01, MUH-P1-01</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>Son sayım listesi / tutanağı</strong></td>
+<td>Sayım yöntemi, fark büyüklüğü, onay; malzeme izi (c)</td>
+<td>Depo</td>
+<td>Son sayım</td>
+<td>Foto / Excel</td>
+<td>P0</td>
+<td>Sayan kişi isimleri kapatılır</td>
+<td>DEP-P0-08</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>İade belgesi</strong> (şantiye→depo fişi; tedarikçiye iade irsaliyesi/faturası)</td>
+<td>İade akışları ve belge türleri</td>
+<td>Depo / Satın alma</td>
+<td>1 + 1</td>
+<td>Foto</td>
+<td>P1</td>
+<td>İsimler kapatılır</td>
+<td>DEP-P0-09, SAT-P2-01</td>
+</tr>
+<tr>
+<td>13</td>
+<td><strong>Fire / hurda / kayıp tutanağı</strong> (varsa hurda satış belgesi)</td>
+<td>Hareket türleri, onay, kayıp tutarı; iz (c)</td>
+<td>Depo / Sahip</td>
+<td>1–2</td>
+<td>Foto</td>
+<td>P1</td>
+<td>İsim, imza kapatılır</td>
+<td>DEP-P0-09</td>
+</tr>
+<tr>
+<td>14</td>
+<td><strong>Düzeltilmiş bir kayıt örneği</strong> (karalama, silinmiş/değiştirilmiş satır)</td>
+<td>Düzeltme yöntemi, değişiklik geçmişi ihtiyacı; iz (c)</td>
+<td>Depo / Muhasebe</td>
+<td>1</td>
+<td>Foto</td>
+<td>P1</td>
+<td>—</td>
+<td>DEP-P1-03, MUH-P0-03</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Satın alma talep / sipariş belgesi</strong> (form, e-posta, mesaj)</td>
+<td>Talep/sipariş modülü kapsamı, eşleştirme</td>
+<td>Satın alma / Şantiye</td>
+<td>1–2</td>
+<td>Foto / Ekran</td>
+<td>P1</td>
+<td>Tedarikçi yetkili adları kapatılabilir</td>
+<td>SAT-P0-01</td>
+</tr>
+<tr>
+<td>16</td>
+<td><strong>Bölünmüş irsaliye/sipariş örneği</strong> (birden fazla şantiye)</td>
+<td>Belge–hareket ilişkisi (veri modeli)</td>
+<td>Satın alma</td>
+<td>1 (varsa)</td>
+<td>Foto</td>
+<td>P1</td>
+<td>Tutarlar kapatılabilir</td>
+<td>SAT-P0-02</td>
+</tr>
+<tr>
+<td>17</td>
+<td><strong>Zimmet formu / demirbaş listesi</strong></td>
+<td>Demirbaş/zimmet kapsamı, seri no takibi</td>
+<td>Depo</td>
+<td>1 form + liste</td>
+<td>Foto / Excel</td>
+<td>P2</td>
+<td>Kişi isimleri kapatılır (yalnız rol/kod)</td>
+<td>DEP-P1-02</td>
+</tr>
+<tr>
+<td>18</td>
+<td><strong>Muhasebe programı ekran görüntüsü</strong> ("hakkında"/sürüm ekranı + stok kartı ekranı)</td>
+<td>Program/sürüm, stok modülü, entegrasyon seviyesi</td>
+<td>Muhasebe</td>
+<td>2–3 ekran</td>
+<td>Ekran</td>
+<td>P0</td>
+<td>Cari bakiyeler görünmeyecek ekran seçilir</td>
+<td>MUH-P0-01</td>
+</tr>
+<tr>
+<td>19</td>
+<td><strong>Muhasebe stok raporu / stok değer raporu örneği</strong></td>
+<td>Değer takibi yeri ve yöntemi</td>
+<td>Muhasebe</td>
+<td>1</td>
+<td>PDF / Excel</td>
+<td>P1</td>
+<td>Tutarlar kapatılabilir; yalnız yapı görülmesi yeterli</td>
+<td>MUH-P0-05</td>
+</tr>
+<tr>
+<td>20</td>
+<td><strong>Muhasebe Excel dışa/içe aktarım örneği</strong> (stok kartı, cari, proje kodu)</td>
+<td>Veri aktarımı ve dosya entegrasyonu fizibilitesi</td>
+<td>Muhasebe / Mali müşavir</td>
+<td>1 dosya</td>
+<td>Excel</td>
+<td>P1</td>
+<td>Cari adlar yerine kod kalabilir</td>
+<td>MUH-P0-01, MUH-P1-01</td>
+</tr>
+<tr>
+<td>21</td>
+<td><strong>Proje / şantiye / maliyet merkezi kod listesi</strong></td>
+<td>Maliyet merkezi yapısı, muhasebe ile kod uyumu</td>
+<td>Muhasebe / Şantiye</td>
+<td>1 liste</td>
+<td>Excel / Foto</td>
+<td>P1</td>
+<td>—</td>
+<td>SAN-P0-02, MUH-P1-01</td>
+</tr>
+<tr>
+<td>22</td>
+<td><strong>Organizasyon / yetki bilgisi</strong> (rol + kişi sayısı + kim neyi onaylar)</td>
+<td>Kullanıcı sayısı, roller, onay akışları</td>
+<td>Sahip</td>
+<td>1</td>
+<td>Elle not / Foto</td>
+<td>P0</td>
+<td><strong>İsim yok</strong>: yalnız rol ve sayı</td>
+<td>SAH-P0-06, SAH-P0-08</td>
+</tr>
+<tr>
+<td>23</td>
+<td><strong>Taşerona teslim tutanağı / hakediş kesinti örneği</strong></td>
+<td>Taşeron takibi, hakediş kesinti raporu</td>
+<td>Şantiye</td>
+<td>1 + 1 (varsa)</td>
+<td>Foto</td>
+<td>P1</td>
+<td>Taşeron firma adı ve tutarlar kapatılabilir</td>
+<td>SAN-P0-03</td>
+</tr>
+<tr>
+<td>24</td>
+<td><strong>İDİS ekranı / demir etiketi fotoğrafı</strong></td>
+<td>Demir etiket/bağ no alanı ihtiyacı, mükellefiyet teyidi</td>
+<td>Muhasebe / Şantiye</td>
+<td>1 + 1</td>
+<td>Ekran / Foto</td>
+<td>P1</td>
+<td>Kullanıcı bilgileri kapatılır</td>
+<td>MUH-P0-02, SAN-P1-03</td>
+</tr>
+<tr>
+<td>25</td>
+<td><strong>Malzeme sertifikası / test raporu örneği</strong></td>
+<td>Belge eki ve parti takibi ihtiyacı</td>
+<td>Şantiye / Teknik ofis</td>
+<td>1</td>
+<td>Foto</td>
+<td>P2</td>
+<td>—</td>
+<td>SAN-P1-03</td>
+</tr>
+<tr>
+<td>26</td>
+<td><strong>Kiralık iskele/kalıp sözleşmesi veya iade tutanağı</strong> (eksik parça faturası varsa)</td>
+<td>Kiralık ekipman takibi, ROI kalemi</td>
+<td>Şantiye / Sahip</td>
+<td>1 (varsa)</td>
+<td>Foto</td>
+<td>P2</td>
+<td>Tutarlar kapatılabilir</td>
+<td>SAN-P1-01</td>
+</tr>
+<tr>
+<td>27</td>
+<td><strong>Yakıt defteri / fişi</strong></td>
+<td>Yakıt/makine sarfı kapsamı</td>
+<td>Şantiye</td>
+<td>1 sayfa</td>
+<td>Foto</td>
+<td>P2</td>
+<td>Şoför/operatör adları, plakalar kapatılır</td>
+<td>SAN-P1-02</td>
+</tr>
+<tr>
+<td>28</td>
+<td><strong>Satış sevk irsaliyesi / satış faturası + sevkiyat listesi</strong> (koşullu)</td>
+<td>Satış kapsamı, müşteri, sevk belgesi; iz (d)</td>
+<td>Muhasebe / Sevkiyat</td>
+<td>1–2</td>
+<td>Foto</td>
+<td>P0 (satış varsa)</td>
+<td><strong>Müşteri adları ve tutarlar kapatılır</strong></td>
+<td>SAH-P0-01, SEV-P0-01/02</td>
+</tr>
+<tr>
+<td>29</td>
+<td><strong>Bir aylık irsaliye klasörü</strong> (yalnız sayım için)</td>
+<td>Aylık belge hacmi (ölçek)</td>
+<td>Satın alma / Depo</td>
+<td>1 ay</td>
+<td>Sayım + klasör sırtı fotoğrafı</td>
+<td>P1</td>
+<td>İçerik fotoğraflanmaz</td>
+<td>SAT-P0-03</td>
+</tr>
+<tr>
+<td>30</td>
+<td><strong>WhatsApp grup mesaj örneği</strong> (malzeme talebi/transfer)</td>
+<td>Gayriresmî kayıt kanalı, talep akışı</td>
+<td>Şantiye / Depo</td>
+<td>1–2 ekran</td>
+<td>Ekran</td>
+<td>P2</td>
+<td><strong>Yalnız açık izinle</strong>; isim, numara, profil fotoğrafları kapatılır</td>
+<td>SAN-P1-05</td>
+</tr>
+<tr>
+<td>31</td>
+<td><strong>KVKK aydınlatma metni</strong> (varsa)</td>
+<td>Fotoğraf/imza/konum işleme kapsamı</td>
+<td>Sahip</td>
+<td>1</td>
+<td>Kopya / PDF</td>
+<td>P2</td>
+<td>—</td>
+<td>SAH-P2-01</td>
+</tr>
+<tr>
+<td>32</td>
+<td><strong>Önceden denenmiş yazılım/yöntemden kalan dosya veya ekran</strong> (varsa)</td>
+<td>Neden bırakıldığını somut görmek</td>
+<td>Sahip / Depo</td>
+<td>1</td>
+<td>Ekran</td>
+<td>P2</td>
+<td>—</td>
+<td>SAH-P1-01</td>
+</tr>
+<tr>
+<td>33</td>
+<td><strong>Kritik seviye / en az stok listesi</strong> (varsa)</td>
+<td>Uyarı modülü ihtiyacı</td>
+<td>Depo</td>
+<td>1</td>
+<td>Foto / Excel</td>
+<td>P2</td>
+<td>—</td>
+<td>DEP-P1-04</td>
+</tr>
+<tr>
+<td>34</td>
+<td><strong>Satış kantar fişi + aynı sevkin irsaliyesi</strong> (koşullu)</td>
+<td>Satışta tartım ve irsaliyenin hangi programdan çıktığı; kantar/e-irsaliye kapsamı</td>
+<td>Sevkiyat / Muhasebe</td>
+<td>1 + 1</td>
+<td>Foto</td>
+<td>P0 (satış varsa)</td>
+<td>Müşteri adı, plaka, şoför adı kapatılır</td>
+<td>SEV-P0-04</td>
+</tr>
+<tr>
+<td>35</td>
+<td><strong>Muhasebe programından stok/proje kodu dışa aktarımı ve mali müşavir teyidi</strong> (muhasebe dışarıdaysa)</td>
+<td>e-irsaliye/İDİS mükellefiyeti, program/sürüm, Excel alışverişi</td>
+<td>Mali müşavir</td>
+<td>1 dosya + telefon notu</td>
+<td>Excel / Telefon Kartı</td>
+<td>P0 (muhasebe dışarıdaysa)</td>
+<td>Cari adlar yerine kod kalabilir</td>
+<td>MUH-P0-01, MUH-P0-02</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Asgari P0 seti (ziyarette en az fotoğrafla):</strong> 1, 3, 6, 7, 8, 9, 11, 18, 22 (+ e-irsaliye geliyorsa 2, satış varsa 28 ve 34, dökme malzeme varsa 4, muhasebe dışarıdaysa 35).</p>
+<hr>
+<h2>2. Ziyaret Sonrası Belge Alma Yöntemi ve Süresi</h2>
+<table>
+<thead>
+<tr>
+<th>Adım</th>
+<th>Ne zaman</th>
+<th>Nasıl</th>
+<th>Sorumlu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Ziyarette fotoğraf</td>
+<td>2 Aralık, oturum sonunda</td>
+<td>P0 belgeler yerinde fotoğraflanır (izinle); Belge Envanter Formu'na numaralanır. Dosya kopyası istenirse firma tercihine göre e-posta veya USB.</td>
+<td>Not tutucu</td>
+</tr>
+<tr>
+<td>2. Talep listesini bırakma</td>
+<td>2 Aralık, kapanışta</td>
+<td>§3'teki kısa listeyi (yalnız eksik kalanlar işaretli) sahibe/ilgili kişiye bırak; <strong>teslim tarihi: 9 Aralık 2026 Çarşamba (5 iş günü)</strong>.</td>
+<td>Görüşmeci</td>
+</tr>
+<tr>
+<td>3. Yazılı eksik listesi</td>
+<td>4 Aralık Cuma'ya kadar (ziyaretten sonraki 2 iş günü)</td>
+<td>E-postayla numaralı eksik listesi + kişisel veri kapatma talimatı + güvenli iletim yolu.</td>
+<td>Görüşmeci</td>
+</tr>
+<tr>
+<td>4. Güvenli iletim</td>
+<td>4–9 Aralık</td>
+<td>Tercih sırası: (1) firmanın kendi paylaşım bağlantısı, (2) şifreli sıkıştırılmış dosya + şifrenin ayrı kanaldan (telefon/SMS) iletilmesi, (3) e-posta. Hassas belgeler için WhatsApp önerilmez.</td>
+<td>Firma</td>
+</tr>
+<tr>
+<td>5. Hatırlatma</td>
+<td>7 Aralık Pazartesi</td>
+<td>Kısa telefon: "Listeden şunlar eksik; zorlanılan bir şey var mı?" Mali müşavir ziyarette aranamadıysa: sahibin izniyle, ziyaretten sonraki 48 saat içinde (en geç 4 Aralık) Mali Müşavir Telefon Kartı ile.</td>
+<td>Görüşmeci</td>
+</tr>
+<tr>
+<td>6. Kapatma</td>
+<td>9 Aralık</td>
+<td>Gelmeyen P0 belge varsa: kısa ikinci ziyaret veya ekran paylaşımlı görüşme talebi. Gelmeyen P1/P2 → teklifte varsayım olarak yazılır.</td>
+<td>Görüşmeci</td>
+</tr>
+<tr>
+<td>7. Saklama</td>
+<td>Süreç boyunca</td>
+<td>Belgeler yalnız proje klasöründe; dosya adı = belge türü + tarih + sıra (kişi adı yok). Firma talep ederse teklif süreci sonunda silinir.</td>
+<td>Ekip</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>3. Müşteriye Bırakılacak Kısa Talep Listesi (tek sayfa, kapanışta verilir)</h2>
+<blockquote>
+<p><strong>[Firma adı] — Belge talep listesi</strong> · Teslim: <strong>9 Aralık 2026</strong> · Lütfen isim, TC no, telefon, imza ve plakaları kapatarak iletiniz. Tutarları kapatmak isterseniz yalnız belgenin yapısı yeterlidir.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>☐</th>
+<th>Belge</th>
+<th>Adet</th>
+<th>Not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐</td>
+<td>Farklı tedarikçilerden gelen irsaliyeler</td>
+<td>4–6</td>
+<td></td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Bir fatura + ilgili irsaliyesi</td>
+<td>1–2</td>
+<td></td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Kesilen bir sevk irsaliyesi (merkez↔şantiye)</td>
+<td>1–2</td>
+<td></td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Depo çıkış fişi / defter sayfası</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Transfer belgesi veya mesajı</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Stok takip dosyaları (Excel/defter)</td>
+<td>Tümü</td>
+<td></td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Malzeme / kod listesi</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Son sayım listesi</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Muhasebe programından stok/proje kodu listesi (Excel)</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Kantar fişi / mikser irsaliyesi</td>
+<td>1–2</td>
+<td>Varsa</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>İade, fire veya kayıp tutanağı</td>
+<td>1</td>
+<td>Varsa</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Satış sevk irsaliyesi / sevkiyat listesi</td>
+<td>1</td>
+<td>Varsa</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Satış kantar fişi + aynı sevkin irsaliyesi</td>
+<td>1 + 1</td>
+<td>Varsa</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Diğer: ______________________</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>İletişim: ____________________</p></section>
+<section class="doc"><h1>Çıktı 4 — Sahada Kullanılacak Veri Toplama ve Gözlem Şablonları</h1>
+<p><strong>Ziyaret:</strong> 2 Aralık 2026 · <strong>Yazdırma:</strong> A4, her şablon tek sayfa (Şablon 2, 3, 5, 7 yatay; diğerleri dikey). Satırlar yetmezse arka yüzü kullanın.
+<strong>Kişisel veri kuralı:</strong> İsim yazılmaz; kişi kodu (K1, K2…) ve rol kullanılır. Fotoğraf numarası F01, F02… şeklinde verilir ve telefondaki sırayla eşleştirilir.
+<strong>Durum kodları:</strong> D = Doğrulandı (belge/gözlem) · B = Beyan · ? = Bilinmiyor · ✓ / ✗ = tutuyor / tutmuyor</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Şablon</th>
+<th>Kaç kopya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Görüşme Not Formu</td>
+<td>8–10</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Süreç Akış Yakalama Formu</td>
+<td>4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Malzeme İzi Formu</td>
+<td>4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Depo / Lokasyon Gözlem Formu</td>
+<td>Lokasyon sayısı + 1 (en az 3)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Belge Envanter Formu</td>
+<td>2</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Ölçek ve ROI Baz Veri Formu (önlü arkalı: A ön yüz, B + C arka yüz)</td>
+<td>1–2</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Problem / İstisna Kayıt Formu</td>
+<td>2</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Ekip İçi Günlük Sonu Özet Formu</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div style="page-break-after: always;"></div>
+
+<h2>Şablon 1 — Görüşme Not Formu   Sayfa ___ / ___</h2>
+<table>
+<thead>
+<tr>
+<th>Rol(ler)</th>
+<th>Kişi kodu</th>
+<th>Tarih / saat</th>
+<th>Yer</th>
+<th>Görüşmeci</th>
+<th>Not tutucu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐SAH ☐DEP ☐SAT ☐MUH ☐SAN ☐TES ☐SEV</td>
+<td>K__</td>
+<td>02.12.2026 <strong>:</strong>–<strong>:</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Soru ID</th>
+<th>Cevap / not (anahtar kelime + sayı)</th>
+<th>Kanıt (foto no / belge)</th>
+<th>D / B / ?</th>
+<th>Takip / açık soru</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;<br>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Plansız ama önemli bilgi:</strong> ...........................................................................................................</p>
+<p><strong>Bu kişiye sonra sorulacak / telefon:</strong> ...........................................................................................................</p>
+<hr>
+<div style="page-break-after: always;"></div>
+
+<h2>Şablon 2 — Süreç Akış Yakalama Formu   Sayfa ___ / ___</h2>
+<table>
+<thead>
+<tr>
+<th>Süreç</th>
+<th>Anlatan (rol / kişi kodu)</th>
+<th>Tarih</th>
+<th>Bağlı soru ID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐ Giriş ☐ Çıkış/sarf ☐ Transfer ☐ İade ☐ Fire/kayıp ☐ Sayım ☐ Satış/sevk ☐ Diğer: ______</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Adım</th>
+<th>Kim (rol)</th>
+<th>Ne yapar</th>
+<th>Belge</th>
+<th>Sistem / Kâğıt / Excel / WhatsApp</th>
+<th>Süre (dk)</th>
+<th>Problem / istisna</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>2</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>3</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>4</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>5</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>7</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>8</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>9</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>10</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>11</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>12</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bu süreçte "olmadığı son durum" (istisna):</strong> ...........................................................................................................</p>
+<p><strong>Kim kontrol ediyor / onaylıyor?</strong> ........................................ <strong>Oluşan kayıt:</strong> ........................................</p>
+<hr>
+<div style="page-break-after: always;"></div>
+
+<h2>Şablon 3 — Malzeme İzi Formu   İz: ☐ (a) Giriş ☐ (b) Transfer/çıkış ☐ (c) İade/fire/sayım farkı ☐ (d) Satış</h2>
+<table>
+<thead>
+<tr>
+<th>Malzeme</th>
+<th>Miktar + birim (başlangıç)</th>
+<th>Hareket tarihi</th>
+<th>Yön</th>
+<th>Başlangıç belgesi / satırı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td>☐ Belgeden kayda (ileri) ☐ Kayıttan belgeye (geri)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Belge türü / no (son 4 hane)</th>
+<th>Kim (rol)</th>
+<th>Nerede kayıtlı</th>
+<th>Miktar + birim</th>
+<th>Tarih</th>
+<th>Foto no</th>
+<th>✓ / ✗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>2</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>3</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>4</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>5</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>7</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>8</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Kontrol</th>
+<th>Sonuç</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Miktar her adımda aynı mı?</td>
+<td>☐ Evet ☐ Hayır → fark: ________</td>
+</tr>
+<tr>
+<td>Birim değişti mi, dönüşüm nasıl yapıldı?</td>
+<td>☐ Hayır ☐ Evet: ________ → ________ (katsayı: ____)</td>
+</tr>
+<tr>
+<td>Kayıt gecikmesi (olay → kayıt)</td>
+<td>____ gün</td>
+</tr>
+<tr>
+<td>Lokasyon / proje bilgisi kayıtta var mı?</td>
+<td>☐ Lokasyon ☐ Proje ☐ İkisi de yok</td>
+</tr>
+<tr>
+<td>Belge tek şantiyeye mi ait?</td>
+<td>☐ Evet ☐ Hayır (bölünmüş)</td>
+</tr>
+<tr>
+<td>Onay / imza var mı?</td>
+<td>☐ Evet (rol: ______) ☐ Hayır</td>
+</tr>
+<tr>
+<td>İz tamamlandı mı?</td>
+<td>☐ Evet ☐ Hayır → kaldığı adım ve neden: ____________________</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Doğrulanan / çürüyen beyanlar (soru ID):</strong> ...........................................................................................................</p>
+<hr>
+<div style="page-break-after: always;"></div>
+
+<h2>Şablon 4 — Depo / Lokasyon Gözlem Formu</h2>
+<table>
+<thead>
+<tr>
+<th>Lokasyon adı/kodu</th>
+<th>Tip</th>
+<th>Sorumlu (rol)</th>
+<th>Tarih / saat</th>
+<th>Foto no aralığı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>☐ Merkez depo ☐ Şantiye konteyneri ☐ Açık alan ☐ Araç ☐ Diğer</td>
+<td></td>
+<td></td>
+<td>F__ – F__</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Kroki</strong> (giriş, raflar/bölgeler, mal kabul noktası, açık alan, belge yeri):</p>
+<table>
+<thead>
+<tr>
+<th>Kroki alanı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><br><br><br><br><br><br><br><br><br><br><br><br></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Gözlem</th>
+<th>Durum</th>
+<th>Not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Raf / bölge numarası</td>
+<td>☐ Var, kullanılıyor ☐ Var, kullanılmıyor ☐ Yok</td>
+<td></td>
+</tr>
+<tr>
+<td>Malzeme / raf etiketi</td>
+<td>☐ Çoğunda ☐ Bazılarında ☐ Yok</td>
+<td></td>
+</tr>
+<tr>
+<td>Ürünlerde barkod</td>
+<td>☐ Çoğunda ☐ Bazılarında ☐ Yok</td>
+<td></td>
+</tr>
+<tr>
+<td>Genel düzen</td>
+<td>☐ Düzenli ☐ Orta ☐ Dağınık</td>
+<td></td>
+</tr>
+<tr>
+<td>Açık alan stoku</td>
+<td>☐ Var (sayılabilir) ☐ Var (tahmini) ☐ Yok</td>
+<td></td>
+</tr>
+<tr>
+<td>Mal kabul noktası / tartı</td>
+<td>☐ Belirli yer ☐ Kantar ☐ Yok</td>
+<td></td>
+</tr>
+<tr>
+<td>Belge saklama</td>
+<td>☐ Klasör ☐ Kutu/çekmece ☐ Dağınık · Kimde: ______</td>
+<td>Kaç aylık:</td>
+</tr>
+<tr>
+<td>Erişim / kilit</td>
+<td>☐ Kilitli ☐ Açık · Anahtar: ______ (rol)</td>
+<td></td>
+</tr>
+<tr>
+<td>Mobil sinyal — kapalı alan</td>
+<td>Operatör: ____ Çubuk: ☐0 ☐1 ☐2 ☐3 ☐4 · Hız: ____ Mbps</td>
+<td></td>
+</tr>
+<tr>
+<td>Mobil sinyal — açık alan</td>
+<td>Operatör: ____ Çubuk: ☐0 ☐1 ☐2 ☐3 ☐4 · Hız: ____ Mbps</td>
+<td></td>
+</tr>
+<tr>
+<td>Wi-Fi</td>
+<td>☐ Var ☐ Yok · Kapsama: ______</td>
+<td></td>
+</tr>
+<tr>
+<td>Cihazlar</td>
+<td>PC ___ · Yazıcı ___ · Etiket yazıcı ___ · El terminali ___ · Telefon (şirket / kişisel) ___ / ___</td>
+<td></td>
+</tr>
+<tr>
+<td>Gece güvenliği</td>
+<td>☐ Bekçi ☐ Kamera ☐ Yok</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div style="page-break-after: always;"></div>
+
+<h2>Şablon 5 — Belge Envanter Formu   Sayfa ___ / ___</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Belge adı / türü</th>
+<th>Kimden (rol)</th>
+<th>Alındı? (E / H / Sonra)</th>
+<th>Format (Foto / Kopya / Excel / Ekran)</th>
+<th>Foto no / dosya adı</th>
+<th>Kişisel veri kapatıldı? (E/H)</th>
+<th>Not / bağlı soru</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>2</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>3</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>4</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>5</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>7</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>8</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>9</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>10</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>11</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>12</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>13</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>14</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>15</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>16</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>17</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>18</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sonra gönderilecekler (teslim: 9 Aralık 2026):</strong> ...........................................................................................................</p>
+<hr>
+<div style="page-break-after: always;"></div>
+
+<h2>Şablon 6 — Ölçek ve ROI Baz Veri Formu</h2>
+<p><strong>A. Ölçek</strong></p>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Değer</th>
+<th>Kaynak (rol / belge)</th>
+<th>D / B / ?</th>
+<th>Soru ID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aktif şantiye sayısı</td>
+<td></td>
+<td></td>
+<td></td>
+<td>SAH-P0-05</td>
+</tr>
+<tr>
+<td>Depo / açık alan / konteyner sayısı</td>
+<td></td>
+<td></td>
+<td></td>
+<td>DEP-P0-02</td>
+</tr>
+<tr>
+<td>Malzeme kalemi sayısı</td>
+<td></td>
+<td></td>
+<td></td>
+<td>DEP-P0-03</td>
+</tr>
+<tr>
+<td>Kullanıcı (depo / şantiye / SA / muh. / yönetici / bekçi)</td>
+<td>__ / __ / __ / __ / __ / __</td>
+<td></td>
+<td></td>
+<td>SAH-P0-06</td>
+</tr>
+<tr>
+<td>Günlük giriş / çıkış / transfer (normal gün)</td>
+<td>__ / __ / __</td>
+<td></td>
+<td></td>
+<td>DEP-P0-07</td>
+</tr>
+<tr>
+<td>Aylık irsaliye · doğrudan şantiyeye %</td>
+<td>____ · ___ %</td>
+<td></td>
+<td></td>
+<td>SAT-P0-03</td>
+</tr>
+<tr>
+<td>Düzenli tedarikçi sayısı</td>
+<td></td>
+<td></td>
+<td></td>
+<td>SAT-P0-03</td>
+</tr>
+<tr>
+<td>Satış payı % · aylık sevkiyat · müşteri (koşullu)</td>
+<td>___ % · ___ · ___</td>
+<td></td>
+<td></td>
+<td>SAH-P0-01, SEV-P0-02</td>
+</tr>
+<tr>
+<td>Demirbaş / alet sayısı (kapsamdaysa)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>DEP-P1-02</td>
+</tr>
+<tr>
+<td>Aktarılacak geçmiş veri (yıl / format)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>SAH-P0-09</td>
+</tr>
+<tr>
+<td>Aynı anda kayıt giren en fazla kişi · yoğun saat</td>
+<td>___ kişi · <strong>:</strong></td>
+<td></td>
+<td></td>
+<td>DEP-P0-07</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Şantiye bazında internet</strong> (G = gözlem, B = beyan)</p>
+<table>
+<thead>
+<tr>
+<th>Şantiye kodu</th>
+<th>İnternet: iyi / kesintili / yok</th>
+<th>G / B</th>
+<th>Şantiye kodu</th>
+<th>İnternet: iyi / kesintili / yok</th>
+<th>G / B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ş1</td>
+<td></td>
+<td></td>
+<td>Ş4</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Ş2</td>
+<td></td>
+<td></td>
+<td>Ş5</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Ş3</td>
+<td></td>
+<td></td>
+<td>Ş6</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>B. ROI baz verisi</strong></p>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Değer</th>
+<th>Kaynak</th>
+<th>D / B / ?</th>
+<th>Soru ID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Malzeme kaydıyla uğraşan kişi · haftalık toplam saat</td>
+<td>___ kişi · ___ sa</td>
+<td></td>
+<td></td>
+<td>SAH-P0-06</td>
+</tr>
+<tr>
+<td>Bir giriş/çıkış kaydının süresi (dk)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>DEP-P0-07</td>
+</tr>
+<tr>
+<td>Depoda günlük kayıt/evrak süresi (sa)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>DEP-P0-07</td>
+</tr>
+<tr>
+<td>Kayıt gecikmesi (gün)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>DEP-P0-07</td>
+</tr>
+<tr>
+<td>"X'ten kaç tane var?" cevap süresi (dk, ölçülen)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>DEP-P0-03</td>
+</tr>
+<tr>
+<td>Son sayım farkı (% veya kalem/tutar)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>DEP-P0-08</td>
+</tr>
+<tr>
+<td>Yıllık kayıp/çalınma/fire/bozulma (TL veya %)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>SAH-P0-10, DEP-P0-09</td>
+</tr>
+<tr>
+<td>Mükerrer/gereksiz alım (yılda kaç kez · tutar)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>SAT-P0-04</td>
+</tr>
+<tr>
+<td>İrsaliye–fatura eşleştirme süresi (sa/ay)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>MUH-P0-04</td>
+</tr>
+<tr>
+<td>Aylık rapor hazırlama süresi (sa)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>MUH-P1-02</td>
+</tr>
+<tr>
+<td>Stoksuzluktan iş durması (yılda kaç kez · kaç saat)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>DEP-P1-04</td>
+</tr>
+<tr>
+<td>Kiralık ekipman iade/eksik parça bedeli (yıllık)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>SAN-P1-01</td>
+</tr>
+<tr>
+<td>Şantiye Excel'lerini birleştirme süresi (sa/ay)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>DEP-P0-03</td>
+</tr>
+<tr>
+<td>Yıllık stoklu malzeme alımı (TL)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>SAH-P0-10, MUH-P0-05</td>
+</tr>
+<tr>
+<td>Ortalama stok değeri — depo + şantiyeler (TL)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>SAH-P0-10, MUH-P0-05</td>
+</tr>
+<tr>
+<td>Depo/büro personel maliyeti (aylık veya saatlik, kabaca)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>SAH-P0-10</td>
+</tr>
+</tbody>
+</table>
+<p><strong>C. Sayısal sağlama (izinle, 3–5 kalem)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Kalem</th>
+<th>Kayıt miktarı</th>
+<th>Fiziksel</th>
+<th>Birim</th>
+<th>Fark</th>
+<th>Fark %</th>
+<th>Açıklanan</th>
+<th>Açıklanamayan</th>
+<th>Not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div style="page-break-after: always;"></div>
+
+<h2>Şablon 7 — Problem / İstisna Kayıt Formu   Sayfa ___ / ___</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Ne oldu? (olay, son örnek)</th>
+<th>Ne sıklıkla?</th>
+<th>Kim çözdü, nasıl?</th>
+<th>Kayıt oluştu mu? (E/H/ne)</th>
+<th>Maliyet / etki (B)</th>
+<th>Anlatan rol</th>
+<th>Soru ID</th>
+<th>Kanıt (foto no)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>2</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>3</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>4</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>5</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>6</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>7</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>8</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>9</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>10</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>11</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>12</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sık duyulan kalıplar (işaretle):</strong> ☐ İrsaliyesiz teslim ☐ Kayıp irsaliye ☐ Mesai dışı teslim ☐ Kayıtsız çıkış ☐ Kayıt dışı transfer ☐ Birim karmaşası ☐ Mükerrer kart ☐ Mükerrer alım ☐ Eksi stok ☐ Gecikmeli kayıt ☐ Kişiye bağımlı bilgi ☐ Taşeron fazla kullanımı ☐ Kiralık iade cezası ☐ Diğer: ________</p>
+<hr>
+<div style="page-break-after: always;"></div>
+
+<h2>Şablon 8 — Ekip İçi Günlük Sonu Özet Formu</h2>
+<table>
+<thead>
+<tr>
+<th>Tarih</th>
+<th>Ziyaret süresi</th>
+<th>Görüşülen roller (kişi kodları)</th>
+<th>Ekip</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>02.12.2026</td>
+<td><strong>:</strong> – <strong>:</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>1. En önemli 5 bulgu</strong></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Bulgu</th>
+<th>D / B</th>
+<th>Soru ID</th>
+<th>Yazılım / kapsam etkisi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>2</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>3</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>4</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>5</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2. Hipotezleri bozan / sürpriz bilgiler:</strong> ...........................................................................................................</p>
+<p><strong>3. Roller arası çelişkiler (açık sorular)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Konu</th>
+<th>Rol A ne dedi</th>
+<th>Rol B ne dedi</th>
+<th>Nasıl netleşecek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p><strong>4. Kapsam etkisi:</strong> Eklenen modül/akış: ........................................ Çıkarılan: ........................................</p>
+<p><strong>5. Ziyaret Sonu Kontrol sonucu:</strong> ✅ ___ · 🟡 ___ · ❌ ___ · Malzeme izi ___/3 · Kırmızı çizgi ihlali: ☐ Yok ☐ Var: ____________</p>
+<p><strong>6. Fiyat soruldu mu?</strong> ☐ Hayır ☐ Evet → ne denildi: ...........................................................................</p>
+<p><strong>7. Açık aksiyonlar</strong></p>
+<table>
+<thead>
+<tr>
+<th>Aksiyon</th>
+<th>Kimden</th>
+<th>Nasıl (tel / e-posta / ziyaret)</th>
+<th>Son tarih</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p><strong>8. Notların temize çekilmesi:</strong> Sorumlu: __________ · Hedef: 3 Aralık 2026 akşamı</p></section>
+<section class="doc"><h1>Ziyaret Sonu Kritik Eksiklik Kontrolü — 2 Aralık 2026</h1>
+<p><strong>Firmadan ayrılmadan önce, 10 dakikada doldurulur</strong> (2 kişilik ekipte not tutucu; görüşmeci bu sırada sahiple sohbet eder). Maddeler Ziyaret Planı'ndaki "Mutlaka çıkmadan önce" kartıyla birebir aynıdır. ✅ Doğrulandı (belge/gözlem) · 🟡 Beyan (kanıt bekleniyor) · ❌ Eksik · 🔴 = "teklif yok" maddesi</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>P0 bilgi</th>
+<th>Soru</th>
+<th>✅</th>
+<th>🟡</th>
+<th>❌</th>
+<th>Not / kanıt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 🔴</td>
+<td>Satış/sevkiyat var mı, payı; depodan mı doğrudan mı</td>
+<td>SAH-P0-01 (+ SEV-P0-01/02/04)</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>2 🔴</td>
+<td>Muhasebe iç/dış + program/sürüm + entegrasyon seviyesi</td>
+<td>MUH-P0-01 · SAH-P0-02 · Müşavir kartı ①⑥</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>3 🔴</td>
+<td>e-İrsaliye/İDİS durumu · firma irsaliye kesiyor mu</td>
+<td>MUH-P0-02 · Müşavir kartı ②③④</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>4 🔴</td>
+<td>Karar verici</td>
+<td>SAH-P0-04</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Bütçe ve zaman beklentisi · başarı kriteri (cümle)</td>
+<td>SAH-P0-04 · SAH-P0-03</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>6 🔴</td>
+<td>Lokasyon sayısı ve tipleri</td>
+<td>SAH-P0-05 · DEP-P0-02</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>7 🔴</td>
+<td>Kullanıcı sayısı ve rolleri</td>
+<td>SAH-P0-06</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Malzeme kalemi sayısı · kayıt aracı</td>
+<td>DEP-P0-03</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Günlük hareket · aylık irsaliye · doğrudan şantiye oranı</td>
+<td>DEP-P0-07 · SAT-P0-03</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Çoklu birim / dönüşüm</td>
+<td>DEP-P0-04</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Transfer tek/iki adım · belgesi</td>
+<td>DEP-P0-05</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>12</td>
+<td>Eksi stok · kayıtsız çıkış</td>
+<td>DEP-P0-06</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>13</td>
+<td>İrsaliye birden fazla şantiyeye bölünüyor mu</td>
+<td>SAT-P0-02</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>14</td>
+<td>Düzeltme kuralı · dönem kapama</td>
+<td>MUH-P0-03 · Müşavir kartı ⑤</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>15</td>
+<td>Depoya girmeyen malzeme · sarf anı</td>
+<td>SAN-P0-01 · SAN-P0-05</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>16</td>
+<td>Proje/maliyet merkezi · taşeron malzemesi</td>
+<td>SAN-P0-02 · SAN-P0-03</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>17</td>
+<td>Şantiyede internet (gözlem) · cihaz</td>
+<td>SAN-P0-04</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>18</td>
+<td>Değer takibi (yalnız miktar / değer) · onay kuralları</td>
+<td>SAH-P0-07 · SAH-P0-08</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>19</td>
+<td>Geçmiş veri aktarımı · açılış sayımı</td>
+<td>SAH-P0-09</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>20</td>
+<td>Sayım ve fark · iade/fire/kayıp ayrımı</td>
+<td>DEP-P0-08 · DEP-P0-09</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>21</td>
+<td>ROI baz: kayıp/fark tahmini · yıllık stoklu alım · ortalama stok değeri · personel maliyeti</td>
+<td>SAH-P0-10 · MUH-P0-05</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+<tr>
+<td>22</td>
+<td>Kantar / kabul farkı · gelen e-irsaliye · (satış varsa) satış tartımı ve irsaliye kaynağı</td>
+<td>TES-P0-02 · MUH-P0-04 · SEV-P0-04</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Malzeme izi</strong> — (a) Giriş ☐ · (b) Transfer/çıkış ☐ · (c) İade/fire/sayım farkı ☐ · (d) Satış (koşullu) ☐ → <strong>___ / 3</strong> · Sayısal sağlama: ___ kalem ☐ yapılmadı (neden: ________)</p>
+<table>
+<thead>
+<tr>
+<th>Toplu kontrol</th>
+<th>Tam</th>
+<th>Kısmi</th>
+<th>Yok</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ölçek</strong> (lokasyon, kalem, hareket, kullanıcı)</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><strong>ROI baz</strong> (kayıt süresi, hareket sayısı, sayım farkı, kayıp/fire, arama/rapor süresi, kişi sayısı, yıllık stoklu alım, ortalama stok değeri, personel maliyeti)</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><strong>Karar verici + bütçe/zaman beklentisi</strong></td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><strong>Belgeler</strong> (asgari set görüldü: irsaliye, kesilen irsaliye, fatura, çıkış fişi, transfer, stok dosyası, sayım, muhasebe ekranı, rol listesi)</td>
+<td>☐</td>
+<td>☐</td>
+<td>☐</td>
+</tr>
+<tr>
+<td><strong>Mali müşavir</strong> (muhasebe dışarıdaysa): ☐ Ziyarette arandı (Telefon Kartı dolduruldu) ☐ Randevu alındı: ____ ☐ Ulaşılamadı</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Eksikler için aksiyon</strong> (her ❌ ve 🔴🟡 için bir satır; mali müşavir maddeleri Telefon Kartı'ndaki ①–⑥ numarasıyla yazılır)</p>
+<table>
+<thead>
+<tr>
+<th>Eksik (#)</th>
+<th>Kimden (rol)</th>
+<th>Nasıl (telefon / e-posta / ikinci ziyaret / mali müşavir — kart ①–⑥)</th>
+<th>Ne zamana</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>TEKLİF KURALI</strong> — <strong>Teklif yok:</strong> 🔴 maddelerden (#1 satış/sevkiyat, #2 muhasebe/entegrasyon, #3 e-irsaliye/İDİS, #4 karar verici, #6 lokasyonlar, #7 kullanıcılar) herhangi biri ❌ ise. <strong>Varsayımlı aralık teklif:</strong> 🔴 maddeler en az 🟡 ise ve 22 maddenin <strong>en az 18'i</strong> ✅ veya 🟡 ise (≈%80). <strong>Kesin teklif:</strong> 22 maddenin tamamı ✅ + mali müşavir teyidi.</p>
+<p>Ayrılmadan önce ❌ sayısı 3'ten fazlaysa kapanışta <strong>takip görüşmesi tarihini</strong> mutlaka al.</p>
+<p>Dolduran: ________ · Saat: <strong>:</strong> · ✅ ___ 🟡 ___ ❌ ___</p></section>
+<section class="doc"><h1>P1 — Ziyarette Fiyat Sorulursa (tek sayfa, sahada okunur)</h1>
+<blockquote>
+<p>İlke: <strong>Kesin rakam yok, aralık var.</strong> Önce kapsam, sonra fiyat. Rakam yalnız sorulursa ve "kapsama göre" diye söylenir. Tüm tutarlar <strong>KDV hariç</strong>.</p>
+</blockquote>
+<hr>
+<h3>1) Kısa yanıt — birebir söylenebilir</h3>
+<blockquote>
+<p>"Bugün tam olarak bunu netleştirmek için buradayız. Fiyatı belirleyen üç şey var: kaç depo ve şantiyede kullanılacağı, mobil ve barkod isteyip istemediğiniz, bir de muhasebe programınızla ve e-irsaliyeyle bağlantı gerekip gerekmediği. Bugün gördüklerimizle <strong>bir hafta içinde</strong> size kapsam önerisi, belgeler tamamlandıktan sonra da <strong>yaklaşık iki hafta içinde</strong> yazılı ve kalem kalem teklif getireceğiz. Bütçenizi aşmamak için en mantıklı yol küçük başlamak: önce bir depo ve bir şantiyede çalışan temel bir sürüm, beğenirseniz büyütmek."</p>
+</blockquote>
+<p><strong>Israr ederse — güvenli ön bant (yuvarlanmış, KDV hariç):</strong></p>
+<blockquote>
+<p>"Kesin rakam için erken, ama size fikir vermesi için söyleyeyim: bizim bu tür kapsamlar için öngördüğümüz aralık şöyle:"</p>
+</blockquote>
+<p><em>(Yalnız sorulursa ekleyin: "Kurumsal yazılım firmalarının benzer kapsam için tekliflerinin bunun biraz üstünde olduğunu görüyoruz.")</em></p>
+<table>
+<thead>
+<tr>
+<th>Kapsam</th>
+<th>Ne içerir (tek cümle)</th>
+<th>Tek seferlik proje bedeli</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Temel</strong></td>
+<td>Malzeme kartları, giriş, çıkış, fire/kayıp düşümü, depolar ve şantiyeler arası transfer + sevk irsaliyesi çıktısı, stok raporları, Excel aktarımı</td>
+<td><strong>yaklaşık 0,8–1,1 milyon TL</strong></td>
+</tr>
+<tr>
+<td><strong>Orta</strong></td>
+<td>Temel + telefonla kullanım/barkod, onaylı transfer, iade, sayım, fotoğraf, yönetici ekranı</td>
+<td><strong>yaklaşık 1,5–2 milyon TL</strong></td>
+</tr>
+<tr>
+<td><strong>Kapsamlı</strong></td>
+<td>Orta + muhasebe/e-irsaliye bağlantısı, internetsiz çalışma, satın alma talebi, demirbaş, proje maliyet raporları</td>
+<td><strong>yaklaşık 2,7–3,5 milyon TL</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Ek bilgiler:
+- <strong>Yıllık bakım ve destek:</strong> proje bedelinin <strong>%15–20'si</strong>. İlk 6 ay garanti kapsamındadır.
+- <strong>Sunucu:</strong> ayda birkaç yüz ile birkaç bin TL arası.
+- <strong>Donanım:</strong> isteğe bağlı. Kendi telefonlarınızla 0 TL; etiket yazıcı + telefonla ≈40 bin TL; el terminalleriyle ≈70–95 bin TL.
+- <strong>Peşin istemezseniz:</strong> kurulum + aylık ödeme modeli de mümkün.
+- Kapsamın ortaya çıkacak büyüklüğü bu bandı <strong>aşağı da yukarı da</strong> oynatır. Örneğin malzeme satışınız varsa ya da internetsiz çalışma gerekiyorsa.</p>
+<hr>
+<h3>2) "Neden hazır program almayalım?" — 3 cümlelik dürüst yanıt</h3>
+<blockquote>
+<p>"Çok yerinde bir soru: Piyasada yıllığı birkaç on bin liradan birkaç yüz bin liraya kadar hazır programlar var ve ihtiyacınızı karşılıyorsa sizin için <strong>daha ucuz ve daha hızlı</strong> seçenek odur. Firmaya özel yazılım ancak hazır programların karşılamadığı ihtiyaçlarınız varsa mantıklı olur: şantiyeler arası onaylı transfer, şantiye/proje bazında maliyet, muhasebenizle bağlantı, kendi iş akışınız gibi. Bir de bu eksiklerin bugün size gerçekten para ya da zaman kaybettiriyor olması gerekir. Bugünkü incelemenin amacı tam olarak bunu ayırt etmek; hazır program yeterliyse bunu size açıkça söyleriz."</p>
+</blockquote>
+<hr>
+<h3>3) Söylenmemesi gerekenler</h3>
+<table>
+<thead>
+<tr>
+<th>Söyleme</th>
+<th>Neden</th>
+<th>Bunun yerine</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tek bir kesin rakam ("1 milyon olur")</td>
+<td>Kapsam belli değil; ilk duyulan rakam çapa olur</td>
+<td>Aralık + "kapsama göre"</td>
+</tr>
+<tr>
+<td>"Yapay zekâyla yapıyoruz, ucuza çıkar"</td>
+<td>Fiyatı rayiçten koparır, kalite algısını düşürür</td>
+<td>"Modern araçlarla hızlı teslim ediyoruz"</td>
+</tr>
+<tr>
+<td>Adam-gün, saat ücreti, iç maliyet</td>
+<td>Pazarlığı saat üzerine çeker</td>
+<td>Kapsam bazlı sabit fiyat</td>
+</tr>
+<tr>
+<td>"Hazır programlar kötü / işinizi görmez"</td>
+<td>Doğrulanmadı; güveni zedeler</td>
+<td>§2'deki dürüst yanıt</td>
+</tr>
+<tr>
+<td>Bakımı "ücretsiz" ya da "sonra konuşuruz" diye geçiştirmek</td>
+<td>Sonradan sürpriz maliyet olur</td>
+<td>"%15–20/yıl, kapsamı şunlar"</td>
+</tr>
+<tr>
+<td>"Muhasebe programınıza kesin bağlarız"</td>
+<td>API erişimi programa ve lisansa bağlı</td>
+<td>"Programınızı görünce hangi seviyede bağlanabileceğini söyleriz"</td>
+</tr>
+<tr>
+<td>"e-İrsaliye zorunluluğunuz var / yok"</td>
+<td>Mükellefiyet doğrulanmadı</td>
+<td>"Mali müşavirinizle birlikte netleştirelim"</td>
+</tr>
+<tr>
+<td>Rakip firma isimleri ve fiyatlarıyla kıyas</td>
+<td>Taraflı görünür</td>
+<td>Gerekirse yazılı teklifte TCO tablosu</td>
+</tr>
+<tr>
+<td>"Ne kadar bütçeniz var?" sorusunu ilk soru yapmak</td>
+<td>Savunmaya iter</td>
+<td>Kapanışta: "Teklifi hangi aralıkta hazırlarsak sizin için anlamlı olur?"</td>
+</tr>
+<tr>
+<td>"Haftaya teklif getiririz"</td>
+<td>Belgeler gelmeden teklif çıkmaz</td>
+<td>"Bir hafta içinde kapsam önerisi, belgeler tamamlanınca yaklaşık iki hafta içinde teklif"</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sahada mutlaka not alın:</strong> Bütçe beklentisi (varsa rakam veya tepki), karar verici kim, istenen başlangıç zamanı, peşin mi aylık mı tercih ediliyor. → Ziyaret sonu kontrol listesi.</p></section></body></html>
